@@ -24,6 +24,12 @@ import { resolveMonthData } from "@/lib/numerology/monthly-profiles";
 import { calculateDynamicPotentials } from "@/lib/numerology/dynamic-engine";
 import { generateDailyForecast } from "@/lib/temporal-prediction-engine-v2";
 import { buildTodayTimingGuidance } from "./engagement-tools";
+import {
+  POWER_POINT_MAP,
+  WESTERN_CATEGORIES,
+  WESTERN_SYSTEM_RULES,
+  getWesternSignCodex,
+} from "@/lib/western-codex";
 interface PdfExportButtonProps {
   insight: AstroInsightOutput;
   numerology: NumerologyData;
@@ -735,6 +741,81 @@ export async function generatePdf(
       SILVER,
     );
     gap(5);
+  }
+  // Western Sign Codex — classified archetype, anatomy, bonds & cross-system rules
+  const westernCodex = getWesternSignCodex(insight.western_sign);
+  if (westernCodex) {
+    const pdfSafe = (s: string) =>
+      s
+        .replace(/[\u2648-\u2653]/g, '')
+        .replace(/[\u2022\u00B7]/g, '-')
+        .replace(/[\u2014\u2013]/g, '-')
+        .replace(/[\u2018\u2019]/g, "'")
+        .replace(/[\u201C\u201D]/g, '"')
+        .replace(/↔/g, '<->')
+        .replace(/→/g, '->')
+        .replace(/[^\u0009\u000A\u000D\u0020-\u00FF]/g, '');
+    sectionHeader(`Western Sign Codex — ${westernCodex.name}`);
+    wrap(
+      pdfSafe(`${westernCodex.dates} · ${westernCodex.element} · ${westernCodex.ruling}`),
+      margin + 2,
+      contentW - 4,
+      7.5,
+      GOLD_DIM,
+    );
+    wrap(pdfSafe(westernCodex.archetype), margin + 2, contentW - 4, 8, WHITE, 'italic');
+    gap(3);
+    const codexLines = (txt: string) => {
+      for (const rawLine of txt.split('\n')) {
+        const line = pdfSafe(rawLine.replace(/\*\*/g, '').replace(/==/g, '')).trim();
+        if (!line) continue;
+        if (line.startsWith('-')) {
+          wrap(line.replace(/^-\s*/, ''), margin + 6, contentW - 10, 7.3, SILVER, 'normal', 0.5);
+        } else {
+          wrap(line, margin + 2, contentW - 4, 7.5, SILVER);
+        }
+      }
+    };
+    for (const cat of WESTERN_CATEGORIES) {
+      const catEntries = westernCodex.entries.filter((entry) => entry.category === cat.id);
+      if (!catEntries.length) continue;
+      subSection(cat.label, GOLD);
+      for (const entry of catEntries) {
+        doc.setFont('helvetica', 'bold');
+        doc.setFontSize(7.4);
+        doc.setTextColor(VIOLET[0], VIOLET[1], VIOLET[2]);
+        checkBreak(6);
+        doc.text(pdfSafe(entry.title), margin + 3, y);
+        y += 4;
+        codexLines(entry.text);
+        gap(2);
+      }
+      gap(2);
+    }
+    gap(4);
+    sectionHeader('The Twelve Power Points');
+    for (const point of POWER_POINT_MAP) {
+      wrap(
+        pdfSafe(`${point.sign} — ${point.point}`),
+        margin + 2,
+        contentW - 4,
+        7.4,
+        SILVER,
+        'normal',
+        0.4,
+      );
+    }
+    gap(4);
+    sectionHeader('Cross-Sign Laws');
+    for (const rule of WESTERN_SYSTEM_RULES) {
+      subSection(rule.title, VIOLET);
+      for (const rawLine of pdfSafe(rule.text.replace(/\*\*/g, '')).split('\n')) {
+        const line = rawLine.trim();
+        if (!line) continue;
+        wrap(line, margin + 5, contentW - 9, 7.4, SILVER, 'normal', 0.4);
+      }
+      gap(3);
+    }
   }
   if (synthesis.sexagenary?.interpretation) {
     sectionHeader("Sexagenary Cycle Analysis");

@@ -24,6 +24,12 @@ import { resolveMonthData } from "@/lib/numerology/monthly-profiles";
 import { calculateDynamicPotentials } from "@/lib/numerology/dynamic-engine";
 import { generateDailyForecast } from "@/lib/temporal-prediction-engine-v2";
 import { buildTodayTimingGuidance } from "./engagement-tools";
+import {
+  POWER_POINT_MAP,
+  WESTERN_CATEGORY_MAP,
+  WESTERN_SYSTEM_RULES,
+  getWesternSignCodex,
+} from "@/lib/western-codex";
 interface EpubExportButtonProps {
   insight: AstroInsightOutput;
   numerology: NumerologyData;
@@ -82,6 +88,9 @@ section.section { margin-top: 2em; }
 table { border-collapse: collapse; width: 100%; margin: 1em 0; }
 table.kv th { text-align: left; width: 38%; font-size: 0.88em; color: #6b4c1a; padding: 5px 10px 5px 0; vertical-align: top; }
 table.kv td { padding: 5px 0; vertical-align: top; }
+p.codex-bullet { margin: 0.2em 0 0.45em 1.1em; text-indent: -0.9em; }
+p.codex-bullet::before { content: "•  "; color: #b08a30; }
+p.codex-tags { letter-spacing: 0.06em; font-size: 0.9em; color: #6b4c1a; }
 table.grid { text-align: center; }
 table.grid td { width: 33%; padding: 12px; border: 1px solid #c0a050; font-size: 1.1em; font-weight: bold; }
 table.grid td.empty { color: #bbb; }
@@ -564,8 +573,57 @@ function buildChapter2(
             .join("")}</table>`,
         )
       : "";
+  // Western Sign Codex — classified knowledge for the native's western sign
+  const wcodex = getWesternSignCodex(insight.western_sign);
+  const codexLines = (txt: string) =>
+    txt
+      .split("\n")
+      .map((l) => l.trim())
+      .filter(Boolean)
+      .map((l) =>
+        l.startsWith("•")
+          ? `<p class="codex-bullet">${esc(l.replace(/^\•\s*/, ""))}</p>`
+          : `<p>${esc(l)}</p>`,
+      )
+      .join("\n");
+  const westernCodexSection = wcodex
+    ? section(
+        `Western Sign Codex — ${wcodex.name}`,
+        [
+          kvTable([
+            ["Sign", `${wcodex.glyph} ${wcodex.name}`],
+            ["Dates", wcodex.dates],
+            ["Element", wcodex.element],
+            ["Ruling", wcodex.ruling],
+            ["Power Point", wcodex.powerPoint],
+            ["Chinese Parallel", wcodex.chineseParallel],
+          ]),
+          `<p><em>${esc(wcodex.archetype)}</em></p>`,
+          `<p class="codex-tags">${wcodex.keywords.map((k) => esc(k)).join(" · ")}</p>`,
+          ...wcodex.entries.map(
+            (entry) =>
+              `<h3>${esc(
+                WESTERN_CATEGORY_MAP[entry.category].label,
+              )} — ${esc(entry.title)}</h3>\n${codexLines(
+                entry.text.replace(/\*\*/g, ""),
+              )}`,
+          ),
+          `<h2>Cross-Sign Laws &amp; Power Points</h2>`,
+          `<table class="kv">${POWER_POINT_MAP.map(
+            (pt) => `<tr><th>${esc(pt.sign)}</th><td>${esc(pt.point)}</td></tr>`,
+          ).join("")}</table>`,
+          ...WESTERN_SYSTEM_RULES.map(
+            (rule) =>
+              `<h3>${esc(rule.title)}</h3>\n${codexLines(
+                rule.text.replace(/\*\*/g, ""),
+              )}`,
+          ),
+        ].join("\n"),
+      )
+    : "";
   const body = `<h1>Chapter 2 — Cosmic Map: Astrology</h1>
 ${westSection}
+${westernCodexSection}
 ${chineseSection}
 ${decanSection}
 ${bdowSection}
