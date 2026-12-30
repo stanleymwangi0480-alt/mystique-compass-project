@@ -8,14 +8,21 @@ const RUNTIME_CACHE = `${CACHE_NAME}-runtime`;
 // shell and install icons are guaranteed available from the very first
 // visit — not just lazily runtime-cached the first time something happens
 // to request them.
+// The app ships to a root domain (/ on Cloudflare Pages) *and* to a GitHub
+// Pages project subpath (/<repo>/), so every hard-coded "/..." URL below would
+// 404 on the subpath deployment. Deriving the base from the service worker's
+// own registration scope makes the same file correct in both places.
+const SCOPE_PATH = new URL(self.registration.scope).pathname;
+const BASE = SCOPE_PATH.endsWith("/") ? SCOPE_PATH : `${SCOPE_PATH}/`;
+
 const PRECACHE_URLS = [
-  "/",
-  "/manifest.json",
-  "/icon-192.svg",
-  "/icon-512.svg",
-  "/icon-192.png",
-  "/icon-512.png",
-  "/favicon.svg",
+  BASE,
+  `${BASE}manifest.json`,
+  `${BASE}icon-192.svg`,
+  `${BASE}icon-512.svg`,
+  `${BASE}icon-192.png`,
+  `${BASE}icon-512.png`,
+  `${BASE}favicon.svg`,
 ];
 
 const ASSET_RE =
@@ -98,7 +105,7 @@ async function networkFirst(request) {
       // Got a "successful" response that isn't actually our app (e.g. a
       // cold-workspace placeholder) — prefer the real cached shell instead,
       // if one exists from a previous successful visit.
-      const shell = await caches.match("/");
+      const shell = await caches.match(BASE);
       if (shell) return shell;
       // No cached shell yet (very first-ever visit during a cold period) —
       // nothing better to show than what the network gave us.
@@ -113,7 +120,7 @@ async function networkFirst(request) {
     const cached = await caches.match(request);
     if (cached) return cached;
     if (isNavigation) {
-      const shell = await caches.match("/");
+      const shell = await caches.match(BASE);
       if (shell) return shell;
     }
     return new Response(JSON.stringify({ error: "offline" }), {
