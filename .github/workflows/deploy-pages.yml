@@ -1,0 +1,67 @@
+name: Deploy Mystique Compass to GitHub Pages
+
+# Builds the Vite app and publishes artifacts/mystique/dist/public to Pages,
+# replacing the old manual gh-pages branch publishing. Runs on every push to
+# master so merges go live automatically.
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --no-frozen-lockfile
+
+      - name: Build app
+        env:
+          PORT: 4173
+          # Project Pages are served from /<repo>/, not the domain root.
+          BASE_PATH: /${{ github.event.repository.name }}/
+          NODE_ENV: production
+        run: pnpm --filter @workspace/mystique run build
+
+      - name: Add SPA fallback and skip Jekyll
+        run: |
+          cp artifacts/mystique/dist/public/index.html artifacts/mystique/dist/public/404.html
+          touch artifacts/mystique/dist/public/.nojekyll
+          rm -f artifacts/mystique/dist/public/_routes.json
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: artifacts/mystique/dist/public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
