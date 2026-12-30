@@ -49,9 +49,9 @@ import {
   X,
   CalendarDays,
   Bell,
-  Users,
 } from "lucide-react";
 import { AccordionContentWithPlayer } from "./accordion-content-with-player";
+import { WesternSignCodex } from "./western-sign-codex";
 import InstallButton from "../InstallButton";
 import { ZOO } from "@/lib/cosmic-fate/zoo";
 import { buildCosmicProfile } from "@/lib/cosmic-synthesizer";
@@ -1385,6 +1385,56 @@ function NewAstroSignDetails({
     </div>
   );
 }
+// ── Chinese / Western Sign Category ──────────────────────────────────────────
+function ChineseWesternCategory({ insight }: { insight: AstroInsightOutput }) {
+  const [subView, setSubView] = React.useState<'combined' | 'codex'>('combined');
+  return (
+    <div className="space-y-4">
+      <div className="grid grid-cols-2 gap-2">
+        <button
+          onClick={() => setSubView('combined')}
+          className={`flex items-center justify-center gap-2 py-2.5 rounded-lg font-cinzel text-[0.6rem] uppercase tracking-[0.14em] transition-all ${
+            subView === 'combined'
+              ? 'bg-primary/15 border border-primary/45 text-amber-200'
+              : 'bg-white/[0.02] border border-white/10 text-slate-400 hover:text-slate-200'
+          }`}
+        >
+          <Sparkles className="h-3 w-3" /> Your Sign
+        </button>
+        <button
+          onClick={() => setSubView('codex')}
+          className={`flex items-center justify-center gap-2 py-2.5 rounded-lg font-cinzel text-[0.6rem] uppercase tracking-[0.14em] transition-all ${
+            subView === 'codex'
+              ? 'bg-primary/15 border border-primary/45 text-amber-200'
+              : 'bg-white/[0.02] border border-white/10 text-slate-400 hover:text-slate-200'
+          }`}
+        >
+          <BookOpen className="h-3 w-3" /> Western Codex
+        </button>
+      </div>
+      {subView === 'combined' ? (
+        <>
+          <NewAstroSignDetails
+            sign={insight.new_astrology_sign}
+            signData={insight.signData}
+          />
+          <button
+            onClick={() => setSubView('codex')}
+            className="w-full py-3 rounded-xl font-cinzel text-[0.62rem] uppercase tracking-[0.18em] text-amber-200/90 border border-amber-400/25 bg-amber-400/[0.06] hover:bg-amber-400/[0.12] transition-colors flex items-center justify-center gap-2"
+          >
+            <BookOpen className="h-3.5 w-3.5" /> Explore the Western Sign Codex →
+          </button>
+        </>
+      ) : (
+        <WesternSignCodex
+          westernSign={insight.western_sign}
+          chineseSign={insight.sign}
+          combinedSign={insight.new_astrology_sign}
+        />
+      )}
+    </div>
+  );
+}
 // ── Results Header ────────────────────────────────────────────────────────────
 function ResultsHeader({
   name,
@@ -2072,10 +2122,7 @@ export function ResultsDisplay({
                 </>
               )}
               {activeTab === "new-astro" && (
-                <NewAstroSignDetails
-                  sign={insight.new_astrology_sign}
-                  signData={insight.signData}
-                />
+                <ChineseWesternCategory insight={insight} />
               )}
               {activeTab === "psychomatrix" && (
                 <>
