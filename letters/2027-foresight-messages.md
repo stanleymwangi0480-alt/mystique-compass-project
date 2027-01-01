@@ -1,479 +1,571 @@
-# 2027 — What the Year Holds
+# 2027 — Family Foresight Messages
 
-*Nineteen people. One letter each. What the year is, what it does, where it can turn, and the few things that change the outcome. The children's letters are written to their mothers.*
-
----
-
-## Before you read
-
-Read your own letter first. Then read the letters of the people you will be handing them to, because half of what makes a warning land is knowing which warning the person in front of you can actually hear. How to hand each one over is at the end.
-
-Some years hand you things. Some years take things back. Some do both, in that order, and the middle of such a year looks like a verdict when it is only the price. A few years give nothing and take nothing, and a person has to be told that plainly or they will mistake a quiet year for a failed one.
-
-Here is the short version of everyone, so you know what you are carrying into each conversation:
-
-Stanley — a beginning wrapped in loss, with the crown arriving after the contest. Sandra — a quiet demolition under a kind sky. Amanda — a gentle year for a private child. Oracle — the household's year, not his. Joyce — the strongest money and standing of anyone here, sitting on the oldest warning there is about partners. Salome — the sky helps while the ground is being poured. Gedion — something false comes down and the body pays for it. John Waithera — seen by strangers while losing the crowd. Zipporah — voice and movement over a slow leak. John Kiragu — the ground moves and the wheel is not his yet. Derick — the one year in this house where everything lines up in his favour. Desh Kiragu — an easy year, and the friends are the test. Peris — chosen, trusted, seen. Mama Mwangi Desh — a harvest of standing rather than cash. Thumbi — the name arrives before the money. Maina — a stage he did not build, and a crowd that leaves. Mwangi Desh — the hardest weather I have ever had to describe to anyone in this family. Vicki — the ground under who she is moves. Antony — movement with a debt attached, under a sky that offers nothing.
+*Final edition. Household by household, in the same spirit as last year's letter — the children read to their mothers, every reading pitched to the age of the person it concerns, and both sides of each year held together.*
 
 ---
 
-## The year itself
+## How to use this
 
-2027 is a soft year with a hard centre. Its mood is charm, taste, patience, relationship, the long quiet game — and there is fire in it, which makes all of that unstable.
+Each household opens with a letter to the parent, then gives a full reading for each child in it, written to the mother the way you like it — as broad as her own reading, but pitched to the child's age. A seven-year-old is told about school, sleep, friends and confidence, never about money or investments. A twelve-year-old is told about the company he keeps. A nineteen-year-old is told about direction and discipline. A grown son or daughter with a life of their own gets their own letter, and their mother's section only tells her what to watch for in them.
 
-Soft years reward people who can wait and punish people who push. Those who force their way this year will meet a wall that does not argue with them; it simply absorbs them and lets them exhaust themselves against it. The atmosphere will feel unserious. Serious people will look around and conclude that nobody is taking anything seriously, and they will be right, and saying so out loud will cost them more than the unseriousness ever did.
+Nothing here names a method, a system, or a figure. The letters read as plain foresight, the way last year's did.
 
-For some in this family the year's tide runs with them. For some it runs directly against. For others it does nothing at all, which is its own kind of test, because a year that gives nothing and takes nothing hands a person back exactly what they build and calls it their own work.
+Each letter closes with a short note on where the year sits in the run of years around it: what last year was, what next year is, and where the heavy one falls. Read that part aloud too — it is the part that stops a hard year feeling like a verdict, and it is the part people remember a year later.
 
-That is the frame. Everything else is in the letters.
+Read each one before sending. Where a line goes further than you would, soften it. You know them.
 
 ---
 
 ## 1. Stanley — a letter to yourself
 
-**What this year is:** a year of beginnings, dressed as a year of losses, that ends in an uncontested win.
+I will start where I left off last year: throwing caution to the wind.
 
-Two things are true about this year at once, and neither cancels the other. The first: things get taken. Not because you lack ability, but because this is the kind of year that tests what you are standing on — promises made to you get broken more often than kept, money lent rarely comes home, agreements get contested, and if you are careless you will find yourself beginning the same road over again and it will exhaust you in a way that looks, from outside, like bad luck. The second: this is also the year of the man who is victorious over what looked like total failure. Effort returns out of proportion to what was put in. Obstacles that should have stopped you dissolve. Help arrives from quarters you did not think to ask.
+I am writing this to myself because I know how I operate. I will read it in January and nod, and by the middle of the year I will have forgotten half of it. So let me be plain with myself now, while the year is still a blank page.
 
-The order is what matters. **The contest first, the crown second.** The likeliest shape of this year is not smooth success. It is success after pressure — a win, a promotion, a breakthrough or a clean beginning that arrives only after the year has exposed a legal, competitive, trust-based or resource-based weak point. If the middle of the year feels like the verdict, you are seeing it wrong. It is only the price.
+This is a beginning year. Not a beginning in the small sense of a new habit or a fresh intention, but the kind that opens a whole volume: doors closing on old arrangements — sometimes abruptly, sometimes by other people's hands — and other doors appearing that I did not plan for. The instruction is simple and it is not comfortable: choose one thing and give it everything. Scattered effort will be punished. Focused effort will compound for years.
 
-**What you will notice in yourself.** You will look more commanding and more optimistic to everyone watching while privately becoming more suspicious, more procedural, more protective of the future — warmer in victory, colder in risk assessment. You will get less willing to rely on a verbal promise. You will stop trying to convince every opponent and start choosing the battles that touch the main road. One expansion that feels exciting early will be delayed, narrowed or rebuilt before it is safe, and at the time it will feel like a setback and afterwards it will read as mercy.
+But I would be lying to myself if I stopped there, because this year carries two currents, and the second is the one that will decide how I remember it.
 
-**Where the damage would come from.** Your name and your standing first; then the direction of your work; then how visible you become; then contracts, law, formal judgment. Opposition is not hypothetical this year — it is scheduled. And around all of that sits one shadow, worth writing down before the moment rather than during it: with power and money in play, you can become domineering, or you can quietly sabotage what you built because you do not believe you deserve it. Both are the same wound.
+The first is the testing current. It is the pattern of a man of real promise who watches things taken from him — not because he lacks ability, but because he trusted the wrong people, moved on a verbal agreement, or left his flank open where he assumed everyone shared his integrity. Money lent in this season rarely comes back. Promises made to me will be broken more often than kept. Agreements will be contested. If I am careless I will find myself beginning the same road over again, and it will exhaust me in a way that looks, from outside, like bad luck. It will not be bad luck. It is a lesson in whom to trust, taught by experience rather than advice, and it repeats until it is learned: verify everything in writing, keep reserves that no one else can see, and never enter an arrangement without a clean way out of it.
 
-**The weather around you.** This year will not match your pace. People will be slower, vaguer, more emotional, less committed than the moment requires, and your instinct to impose order on them will cost you more than it wins. Nothing is being given to you by the atmosphere. Everything you get this year, you build. The one place discipline still works is your own house. September is the door — keep the real launch, the real ask, the real signature for the last third of the year, and go to it alone or at the front of it rather than through a committee.
+The second current is radiant, and I should hold it just as firmly. This is the year of the man who is victorious over what looked like total failure. Effort put in will return out of proportion to what was invested; obstacles that should have stopped me will dissolve; help will arrive from quarters I did not think to ask. There is a real chance that something I begin this year is still standing, still working, long after I am gone. That is the other half of the truth, and it is not cancelled by the first half.
 
-**The longer stretch you are inside.** You have just closed a stretch that ran from birth to your early thirties, and its whole question was whether you had the right to command — you came out of it with authority you did not have at twenty-five. What you entered at thirty-four is different: it asks you to make things and show them. Ideas are cheap in this stretch; finishing is the whole game. You have until your early forties to become a man who finishes, and this year is the first instalment of that.
+The order matters. Expect the contest before the crown. The likeliest shape of this year is not smooth success; it is success after pressure — a win, a promotion, a breakthrough or a new beginning that comes only after the year has exposed a legal, competitive, trust-based or resource-based weakness. If the middle of the year looks like the verdict, I am reading it wrong. It is only the contest. The strongest door opens toward the close of the year, around September, and it opens widest when I am working alone or in the founder's seat rather than waiting for a committee to agree with me.
 
-**What keeps you out of trouble.** Do not expand on faith alone. If contracts, partnership, debt or public competition go live, slow the transaction long enough to build reserves nobody else can see, document every obligation, and keep an exit. Pay the lawyer now rather than later. And start one thing, not three — a beginning year rewards one initiation and punishes a scatter. The money will be thinner than the visibility this year: you will be seen more than you are paid, and you should budget for that rather than resent it.
+Two warnings, written in advance because I will need them at the moment and not afterwards.
 
-Next year the voltage goes up and what you built gets tested in public. The year after opens your voice and your reach. That order is not an accident. This year's discipline is next year's authority.
+The first: my main battlefield this year is authority — my name, my standing, my visibility, and whoever decides to compete with me. That is where the growth is and that is where the damage can be. When opposition comes, I should stop trying to convince everyone and start choosing the battles that touch the main road. Not every fight is mine this year; only the ones that decide the road.
 
-**Where this sits in the run.** Last year closed a chapter — a finishing year that ended things whether or not you were ready for them to end. This year opens a new set of years, and it opens on flat ground: nothing is given to you and nothing is taken by the weather, so what you build is yours without argument. Next year is a waiting year — patience, groundwork, the thing you start now getting its shape while the world moves slowly around it. The year after is your voice: reach, visibility, people hearing from you, and with it a self-consciousness about how you are seen that you will have to push through. Then, three years from now, the heaviest year of the whole run arrives — enormous weight to carry, and weather that drains you while you carry it. Everything you build between now and then is what you will be standing on when it comes. That is why this year is not really about 2027.
+The second: power and money will offer me a shadow. I can become domineering, or I can quietly sabotage what I have built because I do not believe I deserve it. Both are the same wound. So I will write my ethical line down before the moment arrives, not during it.
 
----
+One thing about myself to expect, and to forgive: I will look more commanding and more optimistic to everyone else this year while becoming privately more suspicious, more procedural, more protective of the future. Warmer in victory, colder in risk assessment. That is not me becoming hard. That is me learning.
 
-## 2. Stanley and Sandra — the household
+And about the people around me: they will seem unserious this year — slow, distracted, emotional about things that do not matter, easily offended by order. I will want to fix them and it will cost me. Do not try to convert the crowd. Do the work, conserve the resources, and let the year do what it does.
 
-Your two years pull in opposite directions, and that is the first fact of this house.
+**Where this sits in the run of years.** Last year closed a chapter — a finishing year that ended things whether or not I was ready for them to end. This one opens a new set, and it opens on flat ground: nothing is given and nothing is taken by the weather, so whatever I build is mine without argument. Next year is a waiting year — patience, groundwork, the thing I start now taking its shape while the world moves slowly around it. The year after that is my voice: reach, visibility, people hearing from me, and with it a self-consciousness about how I am seen that I will have to push through. Then, three years from now, the heaviest year of the whole run arrives — enormous weight to carry, and weather that drains me while I carry it. Everything I build between now and then is what I will be standing on when it comes. That is why this year is not really about this year.
 
-Yours faces outward: visibility, contest, authority, a name being established in public. Hers faces inward: a quiet, deliberate pulling-down of things she had assumed were solid, done mostly in private and behind a pleasant surface. You will be in rooms, arguing, being seen. She will be in her own head, sorting what is real. Neither of you is wrong, and neither of you can see the other's year from where you are standing. That is exactly how two people who love each other end up feeling alone in the same house for a season.
-
-The hardest area of the year for her is her closest relationships — it is the weakest thing in her whole year by a distance, and it is also the weakest thing in yours. Two people whose hardest area is the same relationship is not a coincidence. The marriage is not in danger of ending. It is the one thing this year will ask both of you to be deliberate about while everything else is loud.
-
-**What it asks of this house.** One unmissable anchor in the week — the same evening, protected, never rescheduled. Say the difficult thing early and plainly, because her year rewards correcting things and punishes assuming them. No financial commitment either of you cannot justify to the other in writing: her danger is overexposure to something that looks safe too early, yours is trusting an agreement nobody wrote down. And keep the children's world boring — same school, same meals, same bedtime, same people. In a year where both adults are being rebuilt, the children's stability is not a luxury, it is the wall everything else stands on.
-
-One thing to hold between you: do not let her quiet be read as coldness, and do not let your busyness be read as absence. She will go quiet this year. You will be away. Both are true and neither is a verdict.
-
-**One thing about the two of you.** Your runs do not line up. Her hard year is this one, and after it she gets a rebuilding year, then a closing one, then a fresh start with the weather on her side. Yours is this one, then again three years out. That is another reason the two of you have to say things out loud rather than assume them: you will each be carrying your heaviest year at different times, and each of you will be tempted to think the other one is simply being difficult.
+I am not afraid of this year. I am writing this so that I do not waste it.
 
 ---
 
-## 3. Sandra — wife, mother of Amanda and Oracle
+## 2. Stanley and Sandra — the household, together
 
-**The shape of her year:** the softest-looking year she has ever had, sitting on top of the two harshest currents I have ever had to describe to anyone in this family.
+A word on the two of you, because this year tests the marriage more than it tests anything else either of you owns.
 
-From outside it will look like a good year. The weather is on her side — people will be warmer to her than usual, doors that were stiff will open, and she will be liked more easily than she is used to. If she only read the weather she would expect a pleasant year. The year itself is the opposite.
+You are both in years of first proof — his at thirty-four, hers at twenty-five — and you are both being pulled in opposite directions. His year faces outward: visibility, competition, authority, the courtroom of public opinion. Hers faces inward: clearing, study, quiet, the dismantling of things that turned out to be less solid than they looked. He will be seen more and understood less. She will be understood less and seen less. That combination is how couples drift without ever fighting.
 
-Two things are happening underneath. The first is upheaval: plans that looked solid dissolving in the hand, enterprises coming to nothing, obstacles appearing where she expected a clear road. The second is worse, and it is the most intense version of its kind: whatever she has built on a false foundation comes down. Not everything she has built — the part that was true survives. But this is a year that strikes the tower and lets the fall finish. It does not ask permission and it does not negotiate.
+So make the marriage the project of the year, deliberately.
 
-**Why that is more dangerous than it sounds.** Because the weather is kind, nothing will look wrong. The demolition happens in private — in her head, in the sleepless hour, in the sudden tiredness she will call tiredness. Nobody will see it and she will not describe it.
+Keep a weekly anchor — one fixed thing that does not move for work, for family, for anybody. Not a grand gesture; a fixed, unmissable hour. This year you will both need to be reminded that the other is not withdrawing from you, only doing a different kind of work.
 
-**What it is actually doing.** This is a clearing year, and the instruction that comes with it is unusual: let what is false come down on purpose. The people who fight this year lose more than the people who cooperate with it. What is being taken down is not her life. It is the parts built on assumption — a plan never checked, a person trusted for being charming, a belief about herself inherited rather than chosen.
+Say things early. His year punishes unspoken assumptions in business; yours punishes unspoken assumptions at home. Neither of you can afford the silent version of a disagreement this year.
 
-**Where the year lands.** Her name and her standing first — something said about her, or a story told in her absence, is the likeliest form the damage takes, so guard her name the way one guards documents. Then her visibility. Then her inner life, which is unusually strong this year and is where she will do her real work. Then her safety and her body. Career and money are both weak and sit just above her relationships: this is not the year to launch, expand or gamble. It is the year to consolidate, go deep into one skill, and stop paying for things that no longer serve.
+Keep money decisions slow and shared. His pattern is to move fast and trust the handshake; hers is to consolidate rather than commit. Together that is exactly the right instinct — no new financial commitment this year that either of you cannot explain to the other in one sentence, in writing, with a way out.
 
-**The two dangers worth naming out loud.** Her closest relationships are the weakest thing in her entire year, and the pattern is a woman who goes quiet, stops explaining herself, and calls it peace — withdrawal hardening into exile. That is the first. The second is the ordinary physical world: the car, the trips, the sleep, the check-up she keeps postponing, the insurance, the safety of the house, who has keys, who collects the children. In a year like this those are not housekeeping. They are the whole protection.
+**One more thing, about the two of you.** Your runs do not line up. Her hard year is this one, and after it she gets a rebuilding year where her earning and her authority come back, then a closing one, then a fresh start with the weather on her side. Yours is this one, and then again three years out. That is another reason to say things out loud rather than assume them: you will each be carrying your heaviest year at different times, and each of you will be tempted to think the other is simply being difficult.
 
-**The longer run underneath her year.** Until she turns twenty-seven she is in a stretch where the ground shifts fast and a person has to learn to move with it rather than brace against it. That stretch ends soon, and what comes after it is the years where she becomes the one everybody leans on. This year, at the hinge, is where she decides whether she will spend the next decade carrying other people's weight or setting the terms of it. The thing life keeps teaching her — the lesson under everything — is how to hold a boundary while staying kind. This year will teach it with real consequences.
+And protect the children's stability above all. Amanda needs routine and quiet this year more than she needs stimulation, and the baby needs a calm house. A household that stays steady while both parents are under pressure is the real achievement of 2027.
 
-**When it moves.** April and September. What she closes in those months stays closed, in the good sense.
+---
 
-**Where this sits in the run.** Last year came back on her — the kind of year that turns a person around to face themselves, and it was heavy going. This year is the clearing. Next year is the rebuilding, and it is where her earning and her authority come back: a year that pays, on flat ground, for what she consolidated now. The year after closes a chapter. Then a fresh one begins with the weather on her side again. The purpose of this year is not to get anywhere. It is to be standing on ground that is actually hers by the time the rebuilding year arrives.
+## 3. Sandra — wife, and mother of Amanda and Oracle
 
-**For you, Stanley.** She will not tell you the year is heavy. She will tell you she is fine and mean it at the time. Do not ask her whether she is fine; ask her what she has been putting off, then take it off her hands. And do not manage her year for her. She is being taught to hold her own ground, and a husband who steps in front of her costs her the lesson.
+Happy New Year, my love. I want to give you this whole, because the year in front of you will look easier from the outside than it will feel from the inside, and I would rather you were not alone in knowing that.
+
+On the surface, this is a light year for you. People will be drawn to you, gatherings will feel good, and there is a genuine brightness in your social weather — you will be the one others lean on, the strong one with the generous back. Enjoy it. But do not mistake it for the year's real business.
+
+The real business is inward, and it is a clearing.
+
+This is a year of quiet demolition. Things you assumed were solid will turn out not to be — an arrangement, a plan, a friendship, a belief about yourself, a way of doing something that has simply stopped working. When that happens, your instinct will be to hold on and repair. The instruction of this year is different: let what is false come down, on purpose, and do not rebuild on the same ground. This is not a punishment. It is the year removing what was built on sand before it removes you with it. What survives this year will be genuinely yours, and it will hold for a long time.
+
+Practically, that means: do not launch anything big this year. Consolidate. Study something deeply — this is one of the best years of your life for learning, research and specialization, and the skill you build now pays you back starting next year. Choose one thing to go deep into rather than five things to be adequate at.
+
+Three areas need your actual attention.
+
+**Your name.** Reputation is the sensitive field of your year. Be careful with gossip, with other people's dramas, with anything said or signed in writing, and with the company you keep publicly. You do not need to be guarded with friends; you need to be careful about who is not a friend.
+
+**Your body and your safety.** This is the year where the small practical things are the spiritual work: the car, the road, the medical check you keep postponing, the insurance, the gate, the security at home, the children's safety, your own sleep. Fatigue is the year's way in. Treat logistics as a form of prayer this year — not because something terrible is written, but because the year's risk lives in carelessness, and care is how you close it.
+
+**Your people.** Solitude will feel like the right answer this year, and for short stretches it is. But the weakest domain of your year is relationship, and the caution is precise: withdrawal that hardens into isolation. Do not disappear into your own head and call it peace. Keep two or three people close, on purpose, even when you do not feel like talking.
+
+Financially: consolidate rather than expand. Clear what you owe, know exactly where you stand, avoid new commitments. This is not the year to reach; it is the year to become untouchable.
+
+One more thing, said gently. In a year like this, someone will lean on you heavily — flattering you, needing you, treating your strength as a resource. You can be generous, but decide in advance how much, and hold to it. A woman's kindness in a year like this is often what gets spent first.
+
+Your clearest months are April and September. Decisions made then are unusually clarifying, and anything that needs a firm answer is best placed there.
+
+**Where this sits in the run of years.** Last year came back on you — the kind of year that turns a person around to face themselves, and it was heavy going. This one is the clearing. Next year is the rebuilding, and it is where your earning and your standing come back: a year that pays, on flat ground, for what you consolidate now. The year after that closes a chapter. Then a fresh one begins with the weather on your side again. So the purpose of this year is not to get anywhere. It is to be standing on ground that is actually yours by the time the rebuilding year arrives.
+
+Next year you harvest. This year you clear the ground. Do it well and the harvest will be real.
 
 ---
 
 ### 3.1 Amanda — what her year looks like from where you stand
 
-Amanda is eight, and her year is gentle from outside and quiet inside.
+She is seven, so her year is quiet, and quiet is exactly right for her.
 
-The weather is with her — one of the two kindest years a child can have. It brings out imagination, gentleness, play, an unusual ease with other children. From the outside you will say this is a happy year, and you will be right.
+This is an inward year for Amanda: imagination, daydreams, a rich private world, and a mind turning slowly inward to grow. She will be less interested in performing for a crowd this year and more interested in her own things — her drawings, her games, the worlds she makes up. Protect that. It is not a phase to correct; it is her intelligence growing.
 
-Inside, the year turns her inward. It is the year of the observer: quieter, more private, more sensitive to what is not being said in a house, more interested in her own world than in the room. And the specific shape of it is a child who is well-liked and balanced on the outside and who does not say when something is hurting on the inside. Her inner life is the strongest thing in her year by a distance. Her sense of security in her relationships is the weakest.
+The caution is the one that shadows every inward year: withdrawal becoming loneliness. She will want to be alone more, and being alone will feel good to her. Keep the door open, invite her out of it, and make sure she still has two or three real friends by the end of the year. She may attach herself very strongly to one friend or one adult — normal at this age, healthy even, so long as you know that person well.
 
-What that looks like in a house with a new baby in it: she will notice everything and report nothing. She will be helpful in a way that is slightly too grown-up. She will go quiet at exactly the moment you would want her loud. That is not a fault to correct; it is a child guarding something tender. The thing to watch for is her disappearing into her imagination as a place to live rather than a place to play — the self-contained one everybody praises and nobody checks on.
+Her tender areas this year are her health, her sense of safety, and how she is seen. With a new baby in the house, the security theme matters more than usual: keep her routines predictable, her sleep protected, and her place in the family unmistakable. She should never have to compete for her place this year — say it out loud, often, that she is loved the same as before.
 
-So: dull, predictable routines. Time that belongs to nobody else — not the baby, not her brother, hers. Ask her twice, then ask a third time in a different way, because the first answer will be the polite one. And never let her feel she has to compete for her place in the house. At eight a child decides, silently, whether she is wanted or merely accommodated, and this is the year that decision gets made.
+Health: sleep, food, playing outside. Nothing dramatic; just steady. Fatigue and appetite are the small signals to watch.
 
-What not to say to her: nothing about the future, nothing about what she will become, nothing about being grown-up. This year she gets to be small and safe, not impressive.
+What not to do: do not fill her year with activities to make up for a quiet season. One or two things she loves, done properly, is worth more than five she is shuttled through. And do not praise her only for being clever or pretty — this is the year she starts deciding what she is worth, and she will take her answer from you.
 
-**Where this sits in the run.** Last year was steady at home, and next year she takes more charge of her own small world — more independence, more wanting to do things herself. This year is the quiet one in between, which is exactly why it needs protecting rather than filling.
+Her open months are May and September. If there is a new school, a class, a friendship or an activity to encourage, those are the months.
+
+**Where this sits in the run of years.** Last year was steady at home. Next year she takes more charge of her own small world — more independence, more wanting to do things herself. This year is the quiet one in between, which is exactly why it needs protecting rather than filling.
+
+She is a gentle child in a gentle year. Keep her close, keep her playing, and let her be little for one more year.
 
 ---
 
 ### 3.2 Oracle — what his year looks like from where you stand
 
-Oracle is one year old, so I will say the true thing first: a baby has no year of his own. What he has is the year of the house he lives in. Everything here is addressed to you two, about him.
+He is a baby, so his year is not about what he will do; it is about what the household provides for him, and this reading is really a word to you and Stanley.
 
-The weather over him is one of the easy ones — a small child in a year like this gets the soft version: warmth from people, easy sleep once the routine settles, an affectionate and responsive temperament. The interesting thing in his year is the contradiction. The long stretch he is inside until his late twenties is one of the gentlest there is: a stretch where people of standing and warmth are drawn to a person and help them without being asked. Underneath it sits the harder of the two currents in his year, and the harder current is about association — damage arriving not through a person's own actions but through the people and arrangements around them.
+On paper this is a strong year for him — the kind of signature that later in life reads as promise, presence, and a name that carries weight. None of that belongs to a one-year-old. What belongs to a one-year-old is health, safety, sleep, and the emotional temperature of the house.
 
-For an infant that is not a warning to him. It is a warning about the household: who is allowed around him, who cares for him when you are not there, and how carefully the ordinary physical world is handled — the car, the water, the small objects, the doors, the friendly strangers. The two currents do not cancel; they stack. A child who is easy to love attracts people, and the same warmth that helps him is what makes carelessness possible.
+So: keep him well, keep him safe, and keep the house calm. His year is sensitive to the atmosphere around him more than to anything else — a household under pressure is felt by a baby long before it is understood. The best thing you can give him in 2027 is parents who are steady with each other.
 
-So the whole instruction for his year is one sentence: keep the house calm, keep the circle small and known, and let him be exactly as ordinary as a one-year-old should be.
+Practically: his routine, his check-ups, his safety around the house, and plenty of ordinary holding. No pressure, no expectations, no "he is destined for great things" energy projected onto an infant. That pressure is the one thing this year's reading would actually warn against later, and it is entirely avoidable now.
 
-One more thing, because it needs saying. There is nothing here about destiny and I will not pretend there is. A baby's year describes the atmosphere he is being raised in, not the man he will become. What he needs from 2027 is not ambition projected onto him but a settled house, a mother who is not exhausted, a father who is present, and a sister who is not displaced. That is the entire letter. Everything else ever said about a baby's future is the adults talking about themselves.
+**Where this sits in the run of years.** His next two years look gentle — a closing year and then a beginning — and the first year that asks anything of the household comes when he is four. So 2027 is a settling year for him, and settling years are the ones a child's body and confidence are built in.
 
-**Where this sits in the run.** His next two years are gentle ones by the look of them — a closing year and then a beginning — and the first year that asks anything of the household comes when he is four. So 2027 is a settling year for him, and settling years are the ones a child's body and confidence are built in.
+His open months, for what little they mean at his age, are May and September — good months for introducing changes like routine adjustments, travel, or a new caregiver.
 
 ---
 
 ## 4. Joyce Waithera — mother of Salome, John and Gedion
 
-**Where her year sits:** the strongest money and standing of anyone in this family, wrapped around the oldest warning there is about partners.
+Happy New Year, sis. Last year I threw my caution to the wind and told you what I saw. I want to acknowledge what has happened since, because it matters for how I write this one: what we saw for Salome unfolded almost exactly — the stage, the competition, the journeys that came to her with almost no effort on her part, and then the crisis at the end of the year that almost took her from us. That was not a coincidence and it was not luck. It was the year behaving as years behave.
 
-Her year has two currents again, and both are extreme. The first is the warning: ruin through association with others — partnerships, unions, speculations, and advice that sounds better than it is. The second is the opposite and equally real: achievement that carries weight, work that outlasts the person who did it, authority exercised with integrity. Two extremes pointing at one year from opposite ends.
+So I am going to be more direct this time, and give you the whole picture rather than the safe half of it.
 
-Read the order, not the average. Her year pays, and it pays second — pressure first, reward later; exposure first, clarity later; conflict first, authority later. Her name and standing, her legacy, her career momentum and her financial growth are the highest in this entire document. This is a year in which she gains materially. The warning is about *how*. What she earns this year must come through her own authority and her own name. The moment a partner, a union, a speculation or a charming adviser stands between her and the money, the year turns. That warning is not bad luck; it is a description of the exact place where a competent woman hands her judgment to someone more persuasive than herself.
+This is a harvest year for you. What you have genuinely built over the last several years comes back to you — in money, in standing, in recognition, in the respect of people whose respect you actually want. This is not the year to be modest about it or to shrink from it. Doors open this year for those who have done the work, and you have. Financially it is the strongest year you have had in a long while, and it carries weight that will not repeat soon; this is one of those years that decides the shape of the ones after it.
 
-**The weather around her.** The year's tide runs against her, and it frays the ground she stands on rather than striking her directly: small disputes inside groups, friendships thinning, arguments in the family or the church or the committee about who deserves what. Her practicality will find the year frivolous and the people around her unserious, and she will be tempted to say so. That temptation is the entire tax of the year. She is right about the frivolity and she will pay for the comment.
+One thing to expect, so that it does not discourage you: this year pays through contrast. Pressure first, reward later. Exposure first, clarity later. Conflict first, authority later. The friction is not evidence that the year is failing; it is the price of the accuracy that comes with it. A woman who reads the difficult part correctly will collect everything the year owes her; one who reads it as failure will talk herself out of the harvest.
 
-**The longer run underneath her year.** Since her late forties she has been in the stretch where the question stops being whether she can carry things and becomes whether she will command them. That is why authority is her battlefield this year, and why her shadow has two faces: domineering on one side, shrinking from authority that is genuinely hers on the other. Both are the same wound. The thing life keeps returning her to is her own fear of standing fully inside her name.
+Two things must be said alongside that.
 
-**The timing and the protection.** May and September, and they carry more financial weight than the rest of the year put together. The protection is one sentence: no partnership without written terms, no money through another person's hands, no signature on a scheme that is more persuasive than it is documented. Verify the person, not the plan.
+First, the danger this year is not a lack of opportunity. It is overexposure to an opportunity that looks safe too early. That is the exact warning written into this season, and it means partnerships and alliances are your risk zone — not enemies, not bad luck, but people who arrive with a good story, a warm handshake, and a share of something that is not theirs to share. Before you expand anything, define your downside. How much can be lost before it matters? Say it out loud before you sign, not after. Keep a portion of what you have where no one else can reach it. And never let the speed of a good conversation substitute for the slowness of due diligence.
 
-**What to watch in her.** The year will make her more exacting — less patient with vague motives, faster on money, quicker to separate what strengthens her from what locks her in. That is the year working correctly. The version of her to worry about is the one who signs to keep the peace.
+Second, this year asks you a question about your own authority. You are at a stage of life where consequences have had decades to gather, and this year puts a verdict in your hands about legacy: your name, your family, what you leave behind, and who inherits what you have learned. Some of it will come as promotion and recognition; some as the quiet realisation that you are now the elder in rooms you used to enter as the junior. Do not flinch from that. But do not let authority turn into control either. The temptation in a year like this is to hold on too tightly — to manage people instead of leading them, especially at home. There is a check I would have you run quietly through the year: am I using this to serve, or to control? The honest answer, asked often, is the whole discipline.
 
-**Where this sits in the run.** Last year was inward, and it was helped. This year is the money and the authority. Next year closes a chapter — the completion of everything she has been building since her late forties. The year after that, a new beginning starts under weather that drains her, which is worth knowing now: she should start the next thing while she still has this year's strength in her hands. And two years out from then, the heaviest year of her run arrives, a year that also comes back on her. What she consolidates now is what carries her into that.
+On the home front, be patient. Those closest to you will not be at their easiest this year. Affection will feel less freely given and more like something to be negotiated, and you may find yourself carrying the weight of other people's moods. It is a passing weather system, not a verdict on your marriage or your household. Patience, and a little deliberate softness, will do more than confrontation.
+
+**Where this sits in the run of years.** Last year was inward, and it was helped. This year is the money and the standing. Next year closes a chapter — the completion of everything you have been building since your late forties. The year after that, a new beginning starts under weather that drains you, which is worth knowing now: start the next thing while you still have this year's strength in your hands. And two years out from then, the heaviest year of your run arrives, a year that also comes back on you. What you consolidate now is what carries you into that.
+
+Your doors are widest in May and again in September. Put your boldest conversations, your negotiations and your decisions in those windows.
 
 ---
 
 ### 4.1 Salome — what her year looks like from where you stand
 
-Salome is twenty-five, and hers is the strangest shape here: the sky is helping her and the ground is not.
+Her year reverses last year's, and the reversal is the whole message.
 
-The weather is the best available to her — ease, encouragement, light after a heavy stretch, ambitious things becoming possible again. After the year she has just had, where free opportunities came from nowhere and then the floor dropped, she will read this as the reward year. It is not.
+Where the last one handed her opportunities almost for free, this one hands her work — and the work is the point. Her arena is direction: what she is going to do, where she is going to do it, and who she is going to be while doing it. It is a building year, the kind where a floor is laid and nobody photographs the floor. She will be tempted to read that as failure, especially coming off a year of free journeys and applause. It is not failure. It is the year that makes the next ones possible, and it only works if she stays in it long enough to finish something.
 
-Her year is a year of pouring foundations in bad weather. She is structurally capable, patient, and built for work that serves something larger than herself — and the deeper current in her year is the one where a person's capacity gets absorbed by somebody else's plan, their name attached to a foundation that belongs to another, their effort spent where the credit does not reach. Her own year is a threshold: something changes form, status, duty or definition, and it succeeds only if the new thing is stronger than the thing it replaced.
+The outer picture is friendlier than the inner one, and this is the part I want you to hold onto. Doors will keep opening around her — invitations, opportunities, movement, pleasant distractions — while inside she is grinding. If you look only at what is happening to her, you will think she is fine. Look instead at how tired she is.
 
-**What actually happens.** Her overall strength this year is the lowest in this document, and her closest relationships are near the bottom of it — which is to say the year is not generous, and she should not expect it to be. Her work, though, is her strongest area by a very long way: a change of role, of direction, of definition is the single most likely event of her year. Money follows, modestly. What does not happen this year is the harvest. It comes next year and the year after, and only if what she builds now is real.
+There is a deeper current in her year that I want to name, because it explains the moods you will see. This is a year that keeps asking her to begin again from zero in some area — to let go of a version of herself she had settled into and start over as a beginner, even while the world keeps congratulating her. That is disorienting at twenty-four, and it can look from outside like ingratitude or confusion. It is neither. She is being rebuilt from the inside, and the rebuild is the gift.
 
-**The specific danger.** Two forms. First, a person who has just had a frictionless year expects the world to keep behaving that way, and reads a building year as a setback. Second, the leak her year names: her strength going into another person's project. She is generous with her capacity, and generosity is where this year's cost hides.
+Three things to watch.
 
-**The longer stretch she is inside.** Until she is thirty she is inside the stretch that plugs a person into something larger than themselves and asks them to carry it without flinching. It is why she keeps being handed more than she asked for, and it is why her body is the price when the year takes a payment. Sleep, food, the check-up: this year, that is not a metaphor.
+**Her body.** The signature of this year for her is exhaustion mistaken for laziness, and a tendency to treat herself as a machine that needs no maintenance. Health is the weak point — sleep, food, rest that is actually rest. This is where you intervene first.
 
-**When it moves.** April and September. The rest of the year is preparation.
+**Her silence.** The other warning is withdrawal. When she goes quiet it is not always peace; sometimes it is her deciding she is alone in it. Do not let her disappear into her room for weeks and call it focus.
 
-**Where this sits in the run.** Last year was hers to survive — the year that came back on her, the free opportunities and then the floor going out. This year is foundations. Next year the movement returns and she will feel like herself again. The year after brings duty and home. Then, at thirty, an inward year with the weather on her side — which is where the harvest of what she pours this year actually lands.
+**Her relationships.** This is the most strained area of her year. She will feel misunderstood by someone she expected to understand her, and she may end something that mattered. Do not rush to referee. Be the steady place she comes back to.
 
-**For you, Joyce.** Do not tell her this is a good year; she will feel the contradiction and stop trusting the letter. Give her the honest version: the sky is helping, the ground is being poured, the harvest is next year, and the one thing that would ruin it is building somebody else's house.
+What she needs from you is presence, not pressure, and not rescue. Presence. Ask her real questions, keep the door open, feed her, and let her be tired without turning it into a crisis. If she wants to talk about the direction of her life, listen more than you advise — she has to choose the road herself or it will not hold.
+
+Her open months are April and September. If there is a decision to make — a course, a job, a move, an application — those are the months to encourage it in.
+
+**Where this sits in the run of years.** Last year was hers to survive — the year that came back on her, the free opportunities and then the floor going out. This year is foundations. Next year the movement returns and she will feel like herself again. The year after brings duty and home. Then, at thirty, an inward year with the weather on her side, which is where the harvest of what she pours this year actually lands.
+
+And after last year, one thing I will say plainly: keep her close this year. The danger will not announce itself. It will look like a very busy, very quiet young woman who says she is fine.
 
 ---
 
 ### 4.2 Gedion — what his year looks like from where you stand
 
-Gedion is twenty-six, and his year carries two things that are nearly impossible to hold together, which is exactly why it matters.
+His year is inward, and there is more in it than that.
 
-The first is gentle: wisdom that comes from what he has already lived through, insight that lands practical rather than abstract. If that were the whole year it would be a quiet, deepening one. The second is the hardest thing in this whole document: whatever he has built on a false foundation comes down, and it comes down suddenly — the plan resting on an assumption, the belief about himself inherited from somewhere, the role he is playing for other people's benefit. I will not dress it up: it brings accidents and the defeat of plans, and softening that is exactly how people walk into it.
+This is a year that rewards study, reflection, depth and prayer — the kind of year where a man goes quiet, thinks, asks what all of it is for, and comes out the other side clearer about himself. Spiritually it is the richest year he has had in a long time. Practically, it asks him to slow down rather than push.
 
-It does not mean disaster. It means the year picks one structure in his life that is not true and takes it to the ground. The two areas where it lands are his body and his name — not his money.
+But I have to be honest with you about the shape of it, because this year carries a real correction. Something he has been counting on will be tested — a plan, a structure, an institution, an assumption about how his life was going to go. It may look like a plan collapsing or a door closing that he thought was permanent. That is not misfortune falling on him at random. It is the year removing something that was built on sand before he builds the rest of his life on it. If he rebuilds on the same foundations, he will repeat it. If he lets it come down and rebuilds honestly, this becomes the year that saved him a decade.
 
-**What the year is doing underneath.** His inner life is the strongest thing in his year by a wide margin; this is the most spiritually charged year he has had. What is being built below the demolition is a truer foundation for the authority he will want in his late twenties and thirties. That is not consolation, it is the mechanism. The person who cooperates with a year like this comes out with wisdom that cannot be argued with. The person who fights it spends the year being corrected.
+That is why the timing of this year matters so much: what he clears now determines what he can claim next year, which is a year of harvest for him. The clearing is the price of the harvest.
 
-**The specific dangers.** First, withdrawal hardening into isolation — damaging, by absence, the relationships that need presence to survive. He will want to disappear into his head, call it thinking, and the people who needed him will quietly stop expecting him. Second, his body: the year's own warning is a body treated as a machine that needs no maintenance — burnout, the accident that comes from fatigue, the illness that arrives because he did not stop. Third, and this is the practical one: the weather gives him nothing this year. Every single thing that improves is his own doing, and the year will not be generous about it. He must not read a flat year as a bad one.
+The risk to watch is precise: withdrawal that hardens into isolation. He will want to be left alone, and being left alone will feel good at first and bad later. The relationships that need his consistent presence — family, close friends, the people who count on him — are exactly what he will neglect, and the damage will be quiet. It will not look like a fight. It will look like him not being there.
 
-**The longer run underneath his year.** Until he is twenty-eight he is in a stretch where the ground moves fast and the rules do not hold still. It is a hard place to be young. It ends soon, and the years after it are the ones where the safety nets come off and a man has to build without anyone's permission — which is why the foundation being poured this year matters more than the year feels like it matters.
+His tender areas are his health and his name. Health first: fatigue, sleep, and the small physical neglect that men his age call being busy. Then his name — how he is seen, what people say about him, whether he feels respected. He is sensitive to that in a way he will not admit, so do not make it worse by comparing him to anyone.
 
-**The timing and the protection.** April and September are where his judgment is unusually clear. The protection is deliberately unglamorous: sleep, food, the check-up, the helmet, the seatbelt, the road at night, the money he does not lend, and one fixed day a week where he comes out of his own head and is actually present with the people who love him.
+Practically, treat the ordinary protective things as part of the year's spiritual work: the vehicle, the road, the medical check, security, insurance, a contingency plan. In a year shaped like this, carelessness is the only real doorway.
 
-**Where this sits in the run.** Last year was steady. This year is the inward one, and it is the one where the structure comes down. Next year is a year of authority with the ground fraying underneath it — the rebuilding gets tested while the weather works against it. Then, two years out, a finishing year with the weather finally on his side: that is where this is going, and it is why the foundation matters more than the fall.
+What to do: keep him connected without smothering him. Invite, do not interrogate. Give him something to be responsible for — a task, a role, a person to check on — because responsibility is what pulls a withdrawing man back into the world. Encourage the study and the depth; just do not let them become a hiding place.
 
-**For you, Joyce.** Do not lead with the collapse. Lead with the fact that his thinking gets sharpened this year, because that is true and it is what will make him listen. Then give him the two concrete things — his body and his disappearing — and leave the rest. And do not try to rescue the structure that comes down. He has to watch it fall himself.
+His open months are April and September. Anything that asks him to step forward — a conversation, an application, a commitment, a reconciliation — is best placed there.
+
+**Where this sits in the run of years.** Last year was steady. This year is the inward one, and it is the one where the structure comes down. Next year is where he claims his ground — a year of authority, with the ground fraying underneath it, so what he has rebuilt gets tested while it earns. Then, two years out, a finishing year with the weather finally on his side. That is where this is going, and it is why the foundation matters more than the fall.
+
+One more thing. In a year like this, someone weaker will attach themselves to his strength — flattering him, needing him, draining him. It will not be malice on their part. But he will give more than he has and call it kindness. Teach him the difference between generosity and being used; he will need it this year.
 
 ---
 
-### 4.3 John Waithera — what his year looks like from where you stand
+### 4.3 John — what his year looks like from where you stand
 
-John is twenty-one, and his year puts him in front of people whether he plans it or not.
+John has his own letter in this document, because at his age he can receive it directly. But since you will be the one watching him, here is what to hold in mind.
 
-The strongest thing in his whole year is how visible he becomes, and the second is what he makes and says. Nearly all of it. This is not a year of quiet preparation; it is a year where something he does gets seen, by an audience larger than he expects. His work direction is strong too, and his year is a threshold — something changes form, status or definition.
+His voice carries this year. Whatever he writes, speaks, performs, or puts in front of people will travel further than his effort justifies — opportunity will come to him because of how he expresses himself, not because of who he knows. That is a real gift and it is temporary; years like this are meant to be used, and they punish the person who spreads himself across five things instead of committing to one.
 
-The weather, though, is against him in one specific way: it frays his crowd. Small disputes, groups that fragment, friends who drift, a falling-out with people he assumed were permanent. So he gets an audience while losing a circle, and the mistake available to him is to confuse the two — trying to buy the circle back with the audience, or treating the drift as a verdict on him.
+The risk for him is being used. His work and his name will attract people who want a piece of them, and this year his effort may be absorbed into other people's plans and credited to other people's names. Tell him to put his name on his work, and to be generous without being naive.
 
-**The two currents inside the year.** The first is a crossroads: the mind quick, the room open, two acceptable roads offered to see whether he will choose. The second is the taking of credit — his work absorbed into other people's agendas, the credit going where the charm is, the effort spent on projects that will not remember him. Both are live. The version of this year that fails is the one where he lends his talent to a charismatic person's idea and waits to be thanked. The version that works is the one where his name is on the thing.
+The other thing you will notice, and may not understand: he will achieve something visible this year and still feel empty underneath it — as though he is standing at a fork and has not chosen. That is not ingratitude and it is not depression. It is what an active mind does before it commits to a direction. What he needs is not more options; it is permission to choose one road and give his intelligence a home.
 
-**The longer run underneath his year.** Until he is twenty-seven he is in the stretch that strips away safety nets and forces a young man to originate rather than copy. It is exact about the requirement: he cannot follow somebody else's blueprint this year; if he copies, it fails. That is why the crossroads matters so much at twenty-one. What he starts now, under his own name, is what that stretch builds on.
+And this is the year something in his life changes form — a role, a status, a duty, the way he is defined. It will not be dramatic, but by December he will not be quite the same young man as in January. Make sure the new structure is stronger than the one it replaces; that is the measure of whether this year succeeded for him.
 
-**The tax.** Discipline is the precise place life keeps testing him, and this year it will be tested as unfinished things — projects begun and dropped, effort that scatters in the middle of the year. March, September and December carry his momentum. The middle months scatter.
+**Where this sits in the run of years** is set out in his own letter, and the short version for you is this: next year is the heaviest of his young life, and what he learns to finish this year is what carries him through it standing up.
 
-**Where this sits in the run.** Last year the weather was with him. This year he is seen while his crowd frays. Next year is the heaviest of his young life — enormous pressure, exposure, everything at once — and it arrives on flat ground, so it will be carried or dropped on his own strength. The year after is change under a drain. What he learns to finish this year is what gets him through next year standing up.
-
-**For you, Joyce.** Tell him the visible part first; he will hear that. Then the one line that matters: put your name on it. And do not fight the friend group breaking up — that is the year, not a tragedy.
+Keep him to one daily discipline — one, non-negotiable, regardless of mood. That single structure is what turns this year's talent into next year's foundation.
 
 ---
 
 ## 5. Zipporah Kiragu — mother of John, Derick, Desh and Peris
 
-**What this year is:** a year of movement and voice, with a slow leak underneath that nobody will notice until it has already drained something.
+Happy New Year. I hope this finds you well, and I hope you will read this in the spirit it is offered — not as a fortune told, but as a map of the weather ahead so that you are not caught out by it.
 
-Both currents of her year point the same way, which is unusual and worth saying: there is no contradiction to balance here. This year amplifies her. The strongest areas are what she makes and says, then how far it travels, then movement, travel and relocation. Something she writes, says, performs, builds or sends out this year reaches further than she expects, and the money that follows it is real rather than nominal. Her year pays second, though — pressure first, visibility later — and the visibility is the point.
+The last couple of seasons have been hard on you. You have been tested in ways that dulled your sparkle and made you cautious when you are not naturally a cautious woman. That eases this year. Money stops being the emergency it has been; the pressure that has been sitting on you lifts, and by the middle of the year you will feel yourself wanting to be out in the world again — social, visible, in rooms where people are glad you came. Let that happen. Do not talk yourself out of it out of habit.
 
-**The danger, and it is a quiet one.** The weather drains her rather than fighting her. Damage that is invisible until it is cumulative. Trusted associates with hidden agendas, authority miscommunications that build quietly, money leaving through small ongoing expenses rather than one dramatic loss. That is the whole shape of her risk this year. Nothing will feel like a crisis. There will simply be less of her, and less money, at the end of the year, and she will not be able to point at the moment it happened.
+This is a change year for you: movement, variety, new faces, and a restlessness that will not sit still. For you specifically, the gift of it is your voice. Whatever you write, speak, present, teach, or put in front of an audience this year will travel further than the effort you put into it suggests it should. That is the strongest thing in your year by a wide margin — expression, and being seen while you do it.
 
-**The second danger.** Leaving something in a restless week — a job, a post, a commitment, a place — and calling it a decision. The test for this is a year long: if the impulse is still justified a year from now, it was signal; if not, it was weather. And the lesson underneath her whole life is commitment, or the lack of it: restlessness mistaken for growth. This is the year that lesson gets taught.
+So pick one vehicle for that voice and give it your name. One project, one message, one platform — not five. This year rewards the woman who commits to a single channel, and it scatters the one who keeps every option open. Expect to feel that pressure this year: the sense that you must choose the one thing deserving of your full name on it. That feeling is the year working correctly.
 
-**The longer stretch she is inside.** Until she is forty-seven she is in the stretch that runs a person hotter than is comfortable — which is why she keeps being handed things bigger than her own quiet. What comes after it asks her to put her work in front of people and finish it. That is worth knowing now, because the structures she chooses to keep in this stretch are the ones she will be making her name from in the next.
+Now the caution, and it is real, so I will not soften it.
 
-**When it moves.** April and September, when the current runs strongest. Move in those months; do not drift into a decision in the other ten.
+The risk this year comes through other people's actions rather than your own. Your money dealings will be fortunate, but there is danger in them because of what others do with what passes through their hands. So: define your downside before you commit, keep a larger reserve than usual, and never let a warm relationship stand in for a written arrangement. Where someone offers you a share of something that sounds too good, slow down. Your instinct for movement will want to say yes quickly; that is exactly the moment to wait.
 
-**Where this sits in the run.** Last year was the hard one — foundations built against direct opposition, effort with nothing helping. This year is change with a quiet drain inside it. Next year things settle: home, duty, and the weather finally with her, which is where the strain of the last two years gets absorbed. The year after is inward with the ground fraying, so the structures she keeps next year are the ones that hold.
+There is also a temptation particular to this season: the impulse to walk away from something viable in a moment of restlessness. A structure that has served you — a job, a commitment, a routine, a relationship — may suddenly feel like a cage this year. It may not be a cage. It may just be the weather. Before you dismantle anything that still works, apply a simple test: if in a year's time the reasons still hold, they were real. If not, it was restlessness wearing the costume of conviction.
 
-**For you, Stanley.** She will not believe a quiet warning; she will believe a specific one. Give her the leak — the small recurring costs, the trusted person with the hidden agenda, the thing she nearly left in a restless week. Not the general idea of change.
+And one more, said gently because it matters. As you step back out into the world and your charm does its work again, someone will be drawn to you quickly and will not want to let go. It will feel flattering and it will feel easy. Do not let a passing admiration put a stable home at risk. The year offers you the world outside; it does not ask you to trade your peace for it.
+
+Take care of your body this year. Movement suits you — walking, travel, anything that keeps you from sitting still — and a sedentary season would sit badly on you, body and mind both. And expect the year to pay you in contrast: pressure first, then reward; exposure first, then clarity. Do not mistake the first half for the verdict.
+
+Your doors are widest in April and again in September. Put the brave things there: the conversations, the launches, the applications, the travel.
+
+**Where this sits in the run of years.** Last year was the hard one — foundations built against direct opposition, effort with nothing helping. This year is change with a quiet drain inside it. Next year things settle: home, duty, and the weather finally with you, which is where the strain of the last two years gets absorbed. The year after is inward with the ground fraying, so the structures you keep next year are the ones that hold.
+
+Everything about this year says: you have built the foundation, now let the wind in. Just keep your hand on the tiller while it blows.
 
 ---
 
 ### 5.1 John Mwangi Kiragu — what his year looks like from where you stand
 
-John is twenty-two, and his year is one of the harder ones in the house for a reason that is easy to miss: nothing dramatic happens.
+His year is a floor being laid. Not a year of applause or breakthrough — a year of quiet, unglamorous, repetitive work that builds the thing he will stand on for years afterwards. He will not enjoy hearing that, and he will be tempted to conclude that nothing is happening while everyone else moves. Nothing could be further from the truth. He is building; it simply does not photograph.
 
-His year is one where effort to make something permanent keeps being overturned by things outside his control — a plan changed by an institution, a decision someone else makes, security shaken by an expense nobody planned. It is not a punishment, and it goes much more easily for the person who expects the ground to move than for the one who has just finished nailing it down.
+There is a hopeful word inside it, though, and you should give it to him: this is a year of rebirth by work. The effort he puts in now is not lost effort — it is the kind that changes a man's position permanently, provided he does not abandon it halfway.
 
-The likeliest area is work direction: something concrete forms there — a role, a training, a placement, a definition of what he does — with money a distant second. His weakest areas are his closest relationships and his health discipline, and that is the real shape of the year: he will be so occupied holding his ground that the people around him get the leftover version of him.
+His arena is work and money — how he earns, how he structures, how he handles what comes in. This is the year to establish one lasting financial habit and then leave it alone: something automatic, something he does not touch, something that grows quietly. He will want to leap instead. Discourage the leap; encourage the structure.
 
-**The longer stretch he is inside.** Until he is twenty-seven the wheel is not in his hands. That is the plainest way to say it. This is not a stretch for forcing outcomes; it is where a person learns patience, detail, and how to be indispensable in the background. It feels slow at twenty-two and it is doing something specific: building the precision he will use when the wheel comes back at twenty-seven.
+One warning specific to him this year, and it is unusually practical: do not lend money. His generosity is real and it will be tested by people with good stories, and in this season what is lent is rarely returned. Tell him to smile, plead his own obligations, and say no — kindly, but no. That single instruction could save him more than any advice about earning.
 
-**What the weather does.** It gives him nothing and takes nothing. Whatever he gets, he earns. The one specific financial thing in his letter is this: he gives easily, treats people, reaches into his pocket when someone is in need, and a soft year like this makes that habit expensive.
+The weak point is his body. The pattern for him this year is treating himself as a machine that needs no maintenance, and it catches up around this age. One full day of recovery a week, guarded as seriously as work. Sleep. Movement. Say it once and mean it; he will not hear it as nagging if you say it once and mean it.
 
-**The tax.** Discipline — the exact place he will be tempted to skip. One daily structure kept regardless of mood is worth more than any plan he makes in January.
+The other risk is isolation dressed as focus. He will withdraw to get things done and will find it simpler than explaining himself, and by the end of the year he could have built something solid with nobody to show it to. Keep him connected. Ask about his life, not only his work.
 
-**Where this sits in the run.** Two years ago was the most pressured year of his life so far. Last year was his voice. This year is foundations on flat ground. Next year change comes back on him — movement that turns him around to face himself. The year after brings duty and home. The wheel he is waiting for comes back at twenty-seven, and this flat year is the one that decides what he is holding when it does.
+**Where this sits in the run of years.** Two years ago was the most pressured year of his life so far. Last year was his voice. This year is foundations on flat ground. Next year change comes back on him — movement that turns him around to face himself. The year after brings duty and home. The wheel he is waiting for comes back at twenty-seven, and this flat year decides what he is holding when it does.
 
-**For you, Zipporah.** Tell him the ground moves and it is not his fault, and tell him the wheel comes back at twenty-seven. Both are true, and the second is the only thing that makes the first bearable.
+His open months are April and September — the months for the bold decision, the application, the commitment, the conversation he has been postponing.
 
 ---
 
 ### 5.2 Derick — what his year looks like from where you stand
 
-Derick is twenty, and he is the one person in this family where everything lines up in the same direction.
+This is his year to be seen, and it is the strongest year in your household for sheer visibility.
 
-The weather is with him — one of the two best pairings available, bringing harmony, imagination, recognition, work that lands. His year itself is the most auspicious kind there is: advancement, honours, elevation, victory after long initiation and testing. And the long stretch he is inside, from birth to thirty-five, is the one where whatever a person names becomes known and opportunities arrive in the right order. Three separate confirmations of the same year, which is rare in this document.
+His voice, his expression, whatever he puts in front of people — writing, speaking, performing, arguing, creating — will carry further than usual. Teachers will notice him, opportunities will come to him because of how he expresses himself rather than because of who he knows, and something will be handed to him this year that looks like recognition. At his age that can genuinely change the direction of a life, and it is a real gift, not a small one.
 
-So say it plainly to him: **this is his turning-point year, and he should treat it as one.** His visibility and his reputation are the strongest things in it. Something he makes or does gets seen this year, and the seeing is what carries him into his twenties.
+Two cautions, both about the same thing: finishing.
 
-**The two things that could spoil it.** First, the deeper current in his year is the taking of credit — work absorbed by others, credit going where the charm is, effort serving somebody else's name. With everything turning for him, the temptation will be to attach his talent to a charismatic person's project because the room feels good. The rule that saves him is unglamorous: his name on the work, in writing, before the work starts. Second, his own tax is discipline. The stretch he is in rewards exactly the person who finishes, and it is unforgiving about what it lifts and then drops. Whatever goes up in a year like this comes down again unless it is anchored to something built.
+The first is scattered effort. He will want to do everything — five projects, five audiences, five versions of himself — and the year punishes that. One channel, one discipline, one thing finished, is worth more this year than ten things started. Help him choose, and then hold him to the choosing.
 
-**What this year is not.** It is not a year to gamble, and it is not a year to spend the attention. Attention is the currency he is being given, and the year will judge what he did with it. At twenty his job is craft, qualification, and one thing done properly in public.
+The second is follow-through. The resistance in his year is a discipline deficit, and it shows up as enthusiasm that does not survive the boring middle. This is not a character flaw; it is the tax of his age in a year like this. Pick one daily structure — a fixed study hour, a training routine, a commitment he cannot renegotiate — and treat it as unbreakable. That single habit decides whether the year's talent compounds or evaporates.
 
-**Where this sits in the run.** Last year was the heaviest of his life so far — pressure, exposure, a year that asked more than he had. This year everything lines up. Next year is foundations with something quietly sapping him: the unglamorous work, done while tired. Then change, then duty. That is the shape of a good run — the good year is not the end of it, it is the platform for the plain years after it.
+There is a third caution and I want you to hear it clearly, because it is the shadow side of a year of recognition. His effort may be taken up by other people's plans. Someone will use his talent, his energy or his name for their own purposes, and he will not notice until it is done, because he will be flattered by the attention. Teach him to put his name on his work and to notice who keeps their word.
 
-**For you, Zipporah.** Tell him the year is good; he will believe that faster than he believes anything else, and it happens to be true. Then give him the two rules — his name on the work, and finish what he starts — and stop. Do not hedge a good year into a cautious one. It will not come twice.
+There is also a social side. He will attract people this year, and some of them will want a piece of what he has. Teach him the difference between friends and an audience.
+
+And underneath the successes he will feel a strange emptiness — the sense that he is standing at a fork and has not chosen. If he mentions it, do not panic and do not dismiss it. Tell him what I would tell him myself: choose a direction, any honest one, and give your intelligence a home. A sharp mind without a road turns on itself.
+
+His open months are March, September and December. Put the auditions, the submissions, the difficult conversations and the bold applications there.
+
+**Where this sits in the run of years.** Last year was the heaviest of his life so far — pressure, exposure, a year that asked more than he had. This year everything lines up. Next year is foundations with something quietly sapping him: the unglamorous work, done while tired. Then change, then duty. That is the shape of a good run — the good year is not the end of it, it is the platform for the plain years after it.
+
+Watch his health lightly but watch it. This is a year that runs hot, and young men do not pace themselves. Sleep, food and movement matter more than he thinks.
 
 ---
 
-### 5.3 Desh Kiragu — what her year looks like from where you stand
+### 5.3 Desh Kiragu — what his year looks like from where you stand
 
-Desh is thirteen, so this is a school year, a friends year, and a year about who she is in a room.
+He is twelve, so let me put this in the language of a twelve-year-old's life: school, friends, name, body, and the kind of boy he is becoming.
 
-The weather is with her, and for a thirteen-year-old that means friendships come easily, teachers warm to her, and the year feels lighter than the last one. Her year is a mixed one — pressure first, reward later — and its two strongest areas are how she is regarded among people and, oddly for a child, her things and her share of them.
+This is a year in which he will want to be seen — noticed by his friends, chosen, respected, known. That is normal for his age, and this year it is stronger than usual. The healthy version is that he takes up space in a good way: he leads something, he is good at something, he is the boy others trust. The unhealthy version is that he chases the notice of whoever is loudest and picks up their habits.
 
-The harder current in her year needs care in the telling, because what it describes is the gravest thing here: ruin arriving through association with others. At thirteen that is not about money or business. It is about the company she keeps. It is the year where a friend's idea, a group's dare, a person she wants to impress can lead her somewhere she would never have gone alone — and more gently, the year where other people's opinions decide what she wears, what she likes, and who she is. How she is regarded is her strongest area and her closest relationships are her weakest, which in a thirteen-year-old's language means: what people think of her will matter enormously, and she will pay too much for it.
+That is the one thing to watch this year: his company. He will be more influenced by his friends this year than by anything said at home, and the friends he chooses in this season will shape a lot of what comes after. Do not ban people — know them. Have them in the house. Know their names, their parents, where they go, and what they do when nobody is watching.
 
-**The longer stretch she is inside.** Until she is thirty-two she is in the stretch where a person becomes the one others rely on. She is already the dependable one — the child who carries things, holds the family's mood, looks after the younger ones. In this stretch that becomes her identity, and the lesson is the difference between being needed and being used.
+There is a second reason to watch carefully, and I will say it plainly because you are his mother and you should know: this year carries a real warning about being led into things. Not danger in the dramatic sense — the ordinary boy-danger of a dare, a prank, a group decision he would never have made alone, a reputation built by accident among his peers. His name is the tender place this year. Keep him where adults can see him, and teach him early that he is allowed to say no to a friend.
 
-**What to do about it.** Keep the circle visible: know who she is with, and let her know the rule is visibility rather than suspicion. Give her one area of her own that nobody else's opinion touches — a skill, a craft, a discipline. And when she starts repeating a friend's judgment, do not argue with the friend; ask her what *she* thinks, and wait through the silence.
+The other thing this year asks of him is follow-through. He will start things with real enthusiasm and lose interest in the boring middle — the pattern of his age, and this year it costs more. Pick one thing he commits to for the whole year: a sport, an instrument, a subject, a responsibility at home or at church. One thing, kept. It teaches him more than ten things abandoned.
 
-**The tax.** Discipline, and at thirteen that looks like unfinished homework and abandoned hobbies. One thing finished, badly, beats five things started well.
+His body needs attention this year — not a warning, just a fact. Sleep, food and running around. He will be tempted to trade all three for a screen, and this is the year the habit sets.
 
-**Where this sits in the run.** Last year came back on her — a year of facing herself. This year is easier and she is seen. Next year closes something, the year after opens a new one, and the year after that is patience with the weather on her side. She is at the start of a good stretch, which is why the friends she chooses this year matter more than the marks she gets.
+And keep it light. On the surface his year is friendly and bright — he will have good days, good company, and a lightness about him. The caution is not a cloud over him; it is simply where his mother's eyes should rest.
 
-**For you, Zipporah.** Do not tell her the year is severe — at thirteen that becomes a label she lives inside. Tell her the year is easy and the friends are the test.
+**Where this sits in the run of years.** Last year came back on him — a year of facing himself. This year is easier and he is seen. Next year closes something, the year after opens a new one, and the year after that is patience with the weather on his side. He is at the start of a good stretch, which is why the friends he chooses this year matter more than the marks he gets.
+
+His open months are May and September. If there is something new to begin — a school, a team, an activity — those are the months.
 
 ---
 
 ### 5.4 Peris Kiragu — what her year looks like from where you stand
 
-Peris is eight, and hers is one of the two best years in the house.
+She is seven, so her year is not about money or ambition — it is about how she grows up inside the year, and this is a strong one for her.
 
-Both currents of her year point the same way for once. The first says she gets seen, chosen, trusted with small responsibilities and trusted to handle them. The weather agrees: harmony, imagination, an easy place among other children, a happy year. Her strongest areas are how she is regarded and what she does — for an eight-year-old, being known as the one who does things properly, and being handed the small jobs that matter. She will like that.
+The gift of it is confidence and recognition. She will be noticed this year — by teachers, by other children, by adults — and the things she tries will come back to her with praise attached. There is a quality of promise around her this year that people will feel without being able to name it: she will be the child who is singled out, chosen, given the small honour. Let her enjoy it. Put her in front of the things she is good at, and let her win something and lose something, with you there for both.
 
-The risk attached to it is the one her longer stretch names: until she is in her twenties she is in the stretch where a person becomes the one others rely on, and a child who is good at being useful gets used. At eight that looks like the one who always helps, always shares, always gives way.
+The thing to watch is that she does not start to measure herself by attention. A child praised easily in a year like this can begin to believe she must perform to be loved. So praise her for effort you can actually see, and love her exactly the same on the days she is nothing special at all.
 
-**What to watch.** Whether she is being relied on or simply being liked. Whether she says no easily or only after checking a face. Whether the small responsibilities are hers by choice or by default. Her closest relationships are the weakest thing in her year, which for a child is worth noticing quietly rather than acting on.
+Her health and her routine are the practical focus — sleep, food, playing outdoors, the small order of a day. This is the year the body's habits are set, and it is mostly about the simple things being steady. If she is unwell this year, it will be the ordinary childhood kind, made worse by a late night and a rushed morning. Steadiness is the medicine.
 
-**What not to say to her.** Nothing about being special. A child in a year like this hears that everywhere and it does not help. Tell her what she did, not what she is.
+She is also going to be drawn to one adult or one friend very strongly and will want to be in their company constantly. That is normal and healthy — just be sure the person she attaches to is someone you know well. And because she is strong-willed in a way that surprises people who underestimate her, do not break that. Teach it manners; it will serve her for the rest of her life.
 
-**Where this sits in the run.** This is her good year. Next year closes something for her and drains a little, the year after is a fresh start on flat ground, and the year after that is a heavy one that asks her to carry more than a child should. So this year is the one to give her something of her own to be good at.
+Her open months are May and September. If there is a new school, a class, an activity or a friendship to encourage, those are the months.
 
-**For you, Zipporah.** Give her one responsibility she has earned and let her keep it, and make sure she is not the one carrying the mood of the house.
+**Where this sits in the run of years.** This is her good year. Next year closes something for her and drains a little, the year after is a fresh start on flat ground, and the year after that asks her to carry more than a child should. So this is the year to give her something of her own to be good at.
+
+She is a child in a good year. Keep her close, keep her humble, and let her shine.
 
 ---
 
 ## 6. Mama Mwangi Desh — mother of Thumbi, Maina, Mwangi and Vicki
 
-**The shape of it:** the harvest of a long stretch, where what gets paid out is standing rather than cash.
+Happy New Year. This is a significant year for you, and I want to give it to you whole rather than in pieces.
 
-Her year is the most favourable of its kind: authority, command, reward for work already done, the creative and intellectual effort of years coming back as recognition. Under it sits a completion — the closing of something, and the weight that goes with closing: this is the year that ends a chapter and leaves almost no residue, provided the endings are made cleanly.
+This is a year of completion — and completion, at your stage of life, is not a sad word. It is the year when things that have finished their purpose finish, and things that have been quietly ripening come to harvest. You have been carrying a household for a long time. This year some of that weight is meant to come off your shoulders, and the pattern is specific: what you release, you release on purpose, with your own hands and with your blessing — not by losing it. Where you hold on past the point of use, the year will make it harder for you. Where you let go deliberately, it will feel like relief and not like loss.
 
-That combination is why the year feels larger than her energy levels. Her strongest areas are her legacy and memory, then how publicly she is seen, then service, then her inner life. Her weakest are work momentum and money — both modest. That is the shape of a closing year with authority in it: what she gains is standing and recognition and the settling of her name in other people's minds, not a larger balance. Read as a financial year, she will be disappointed. Read as the year her authority is confirmed, it is exact.
+The other half of your year is authority and harvest. This is one of the strongest years for a woman in your position to be recognised for what she has actually built — the children, the home, the work, the reputation. People will come to you for judgement this year. Your name will carry weight in rooms you are not in. That is not flattery; it is the harvest of a long sowing, and it deserves to be received rather than brushed aside.
 
-**What the weather does.** It is lukewarm for her — no friction, no support, and one specific form of cost. Someone younger or weaker will try to crawl into her life to be cared for. She is warm, she is capable, she is the one people bring their troubles to, and this year that instinct gets tested by a person who is not asking for advice but for a mother. The question to hold over the year is the plain one: *am I needed here, or do I need to be needed?*
+The outcome of a year like this is transitional: something changes form — a role, a duty, a definition, the shape of your days. The year succeeds if what replaces it is stronger than what it replaced. So when a responsibility ends this year, do not simply grieve it; replace it deliberately with something worthy of the space it leaves.
 
-**The longer stretch she is inside.** Since her early forties she has been in the stretch that asks whether she will command — and she is at the very edge of it. What follows is the stretch of release, where things are let go of whether or not a person chooses it. That is exactly why this year's instruction is deliberate release: what she lets go of herself this year, she will not have taken from her next year.
+But hold both sides, as always.
 
-**The timing.** March, September and December, and they are unusually clean — endings made there leave minimal residue. If something needs closing properly, without drama, those are the months.
+The shadow of a year like this is authority turning into control. You will be tempted to manage your grown children instead of trusting what you raised, and to keep the reins of things that are ready to be handed over. The question to ask yourself quietly, more than once this year: am I holding this because it needs me, or because I need to be needed? The honest answer is the whole discipline of the year.
 
-**The protection.** Her shadow is authority with two faces: domineering, or shrinking from power that is properly hers. And the unromantic instruction of a closing year: clear the account, do not load it. Do not take on a new long obligation this year, however worthy, and do not lend her name to something she would then have to carry.
+The second caution is about who attaches to your strength. In a year like this, someone weaker will come and lean on you — a relative, a friend, someone with a good story and an open hand. You are generous by nature, and this year generosity without a boundary will cost you. Decide in advance what you will give, and hold to it.
 
-**Where this sits in the run.** Last year was money and authority on flat ground. This year closes the chapter. Next year a new beginning starts with the ground fraying under it, which is the reason not to load this year with new obligations — the next thing begins whether or not she has cleared her hands. Then patience with the weather with her, then her voice, and then the heaviest year of the run some way out.
+One practical word on money: this is a year for clearing rather than committing. Settle what is outstanding, do not load new obligations onto the year, and do not make major new investments. A clean balance sheet is worth more than an exciting one this year.
 
-**For you, Stanley.** She will not want this framed as a warning. Frame it as vindication: this is the year her authority is confirmed, and the only thing that could dilute it is taking on one more person to look after.
+Your doors are widest in March, September and December. Put the difficult conversations, the family decisions, and anything that needs a blessing in those months.
+
+**Where this sits in the run of years.** Last year was money and authority on flat ground. This year closes the chapter. Next year a new beginning starts with the ground fraying under it, which is the reason not to load this year with new obligations — the next thing begins whether or not your hands are clear. Then patience with the weather with you, then your voice, and then the heaviest year of the run some way out.
+
+And take care of your body through the year. This is a year that asks a lot of a woman's stamina, and rest is part of the work, not a reward for it.
 
 ---
 
 ### 6.1 Thumbi — what his year looks like from where you stand
 
-Thumbi is twenty-seven, and his year is a beginning wrapped inside a year about reputation.
+This is a rising year for him, and it comes with a warning printed on the back of it.
 
-His year is amplifying — both currents point the same way — and its strongest areas are how he is regarded, then how visible he becomes, then authority. That is a year in which a young man gets a name. It is also a year in which the thing he names gets tested in public: it pays second, exposure first and clarity later, conflict first and authority later. The version of his year that fails is the one where he expects a beginning to feel like a beginning. It will feel like being looked at before he is ready.
+The gift first: this is a year in which his name travels. Whatever he launches, builds or puts his name to will become known — quickly, and further than he expects. Opportunity will come to him through people rather than through effort: friendships, alliances, introductions and partnerships that feel almost fated. He is unusually good at attracting the right connections this year, and his instinct to go it alone is exactly the thing to discourage. Tell him to say yes to good people this year — this is the year his friends open doors for him.
 
-**The contradiction worth holding.** His year's theme is reputation, and the stretch he is inside — from birth to thirty-five — is the one where a man is dropped into the material game to learn that he has a right to command. Underneath it sits the danger of that stretch and of this year: domination on one side, self-sabotage around money and power on the other. A young man given authority before he has finished earning it will either become someone who takes, or someone who quietly breaks what he has built because he does not believe he deserves it. Same wound, two directions, both live.
+The warning is that the same speed works in both directions. What rises fast in a year like this can also turn fast. His reputation, his visibility and his earning power are all activated at once, and the temptation that comes with that is overreach — taking on more than he can hold because the door opened. He will be inclined to believe that because the opportunity arrived, it must be meant. It is not always meant.
 
-**The weather.** It gives him nothing and takes nothing, and that matters here: a beginning year under a flat sky will be quieter than his year suggests. The reward is not the noise. It is what is still standing at the end of it.
+The other caution is authority. When a young man suddenly has money, attention and influence, he can become domineering, or he can quietly sabotage himself because he does not feel he deserves it. Both come from the same place. Tell him to write down, in advance, the line he will not cross with money and with power — before the moment arrives, not during it.
 
-**What to watch.** His relationships are the weakest thing in his year and his health discipline is modest. Beginning years make people spend their bodies and their people to buy a name. September is his window; the rest is groundwork.
+One more thing, and it belongs to this year specifically: people will want to lean on his strength. Some will admire him genuinely; others will want to be carried. He is at the age where being needed feels like being loved, and this year the difference will cost him something if he does not learn it now. Generosity with a boundary is the instruction.
 
-**Where this sits in the run.** Last year closed a chapter. This year he gets a name. Next year is the heaviest of his life so far, and the weather is with him for it — exposure, pressure, and help arriving. The year after is his voice. Then, three years out, foundations built against direct opposition: the first real test of whatever he has made by then.
+His open month is September. If there is a decision about a venture, a partnership, a move or a big commitment, that is when to make it.
 
-**For you, Mama Mwangi Desh.** Tell him the year gives him a name and does not give him the rewards yet. He is young enough to hear that as a challenge and old enough to hear it as truth.
+**Where this sits in the run of years.** Last year closed a chapter. This year he gets a name. Next year is the heaviest of his life so far, and the weather is with him for it — exposure, pressure, and help arriving. The year after is his voice. Then, three years out, foundations built against direct opposition: the first real test of whatever he has made by then.
+
+And keep an eye on how he treats the people who were there before the rise. That is where a year like this reveals what a man is.
 
 ---
 
 ### 6.2 Maina Desh — what his year looks like from where you stand
 
-Maina is twenty, and his year is loud from outside and quiet underneath.
+He is at the age where everything is a fork, and this year he will feel it sharply.
 
-How visible he becomes is the strongest thing in his year, and what he makes and says is second. Something he does this year gets seen. His year is a threshold, and his work direction is close behind. That is the shape of a young man handed a stage he did not build.
+His year is one of expression: he will want to be seen, heard, known and taken seriously. His voice — how he speaks, what he creates, how he presents himself — will carry further than usual, and attention will come to him through it. This is real, and he should use it rather than sit on it. Whatever he puts in front of people this year will land better than he has any reason to expect.
 
-But the weather is against him in one specific way: it frays his crowd. Disputes inside groups, resource fights, friendships fragmenting, the social ground thinning. The audience arrives at the exact moment the crowd leaves. That is the tension to hold: he will be seen by strangers while losing people he counted on, and the risk is that he reads the second as failure and the first as the whole story.
+Underneath it, though, is the fork. He will achieve something this year and still feel that he has not chosen his road — that while one thing went well, another was left untaken, and he cannot stop thinking about it. That feeling is not a sign something is wrong with him. It is what an active mind does before it commits. The worst thing he can do this year is keep every option open in case he chooses wrong; the best is to choose one honest direction and give his intelligence somewhere to live. A sharp mind without a road turns on itself, and that is where his anxiety comes from if he lets it.
 
-**The two currents.** The first is a crossroads — the mind quick, the road unchosen, two acceptable options offered to see whether he will choose. The second is the taking of credit: work absorbed by others, credit going where the charm is. Together they describe the classic twenty-year-old's mistake — lending his talent to a charismatic friend's plan and waiting to be thanked. His year pays second. The reward is real if his name is on the thing.
+The practical warning for him is scattering: too many projects, too many audiences, nothing completed. By the end of this year he should be able to point at one thing he finished. One. Help him hold that line.
 
-**The longer stretch he is inside.** From birth to thirty-five he is in the stretch that strips away safety nets and forces a person to originate rather than copy. He cannot follow somebody else's blueprint this year; copying fails. That is why the crossroads is the central question and why the answer cannot be both.
+There is a second pattern to watch, and it is about people. This year his effort may be absorbed into other people's plans — his ideas used, his work credited elsewhere, his generosity taken for granted. Not out of malice; simply because he gives it away. Teach him to put his name on what he does and to notice who keeps their word.
 
-**The tax, and it is specific.** The thing life keeps putting in front of him is other people's problems — the need to fix their moods, manage their lives, rescue them. In a year with a loud social life and a fractured crowd, that instinct will find plenty of work. Every hour spent correcting other people's weather is an hour not spent on the one thing that would make his name.
+And one thing about the world around him this year: he will find other people frivolous, unserious, easily distracted, and he will want to correct them. Tell him not to spend his energy that way. Keep his own pace, stay out of other people's drama, and let the year's silliness pass him by. It is not his job to fix the mood of the people around him.
 
-**The timing.** March, September and December carry the momentum. The middle of the year scatters.
+Practically: one discipline held regardless of mood; one channel for what he is good at rather than five; and careful tracking of the little money he handles — not investment, just the habit of knowing where it went. That is the whole curriculum for a nineteen-year-old in a year like this.
 
-**Where this sits in the run.** Last year the weather was with him. This year he is seen while his crowd frays. Next year is the heaviest of his young life, on flat ground. Then change under a drain, then duty. What he chooses this year is what he is holding when the heavy year arrives.
+**Where this sits in the run of years.** Last year the weather was with him. This year he is seen while his crowd frays. Next year is the heaviest of his young life, on flat ground. Then change under a drain, then duty. What he chooses this year is what he is holding when the heavy year arrives.
 
-**For you, Mama Mwangi Desh.** Tell him to pick the road and put his name on it. Do not argue with him about the friends; he will defend them and learn nothing. Ask him which of the two roads he would take if nobody was watching.
+His open months are March, September and December. If there is a course, a job, an application, or a conversation that decides a direction, put it there.
 
 ---
 
 ### 6.3 Mwangi Desh — what his year looks like from where you stand
 
-Mwangi gets his own letter after this one, because his year is the hardest in this document and should be read in full rather than summarised. What you need as his mother is narrower.
+He has his own letter in this document, so here is only what a mother should know.
 
-His year is the one combination that stands out as dangerous from every direction: a year that pulls down weak structures, landing on a man whose nature the weather is directly fighting. It is not merely an unhelpful year; it is a year that runs against him. He will not describe it that way. He will describe it as things taking longer than they should, partners being difficult, decisions that used to be obvious becoming tangled, and a body that is tired all the time. Those are the symptoms of the year, not the failure of the man.
+This is his building year. It is quiet, unglamorous and repetitive, and from outside it may look as though he is standing still while others move. He is not. He is laying a floor, and the work does not photograph. This is also a year that changes something in the shape of his life — a duty, a role, a definition — and it succeeds if the new structure is stronger than the one it replaced. What he builds now is what he will stand on.
 
-Two things a mother can do and one she cannot. She can make sure he is not alone in it — by being present, not by advising. She can make sure he eats, sleeps and goes for the check-up, because his body is where this year takes its payment. She cannot stop the structure that is going to be rebuilt, and stepping in front of it only means he rebuilds it later, with her in the way.
+Two things to watch. First, he will go solitary to get things done — self-contained, increasingly private, doing the work alone because it is simpler than explaining it. That is his strength this year, but it has a cost, and if it hardens he will end the year with something solid and nobody to show it to. Keep him connected. Ask about his life, not only his progress.
 
-**Where this sits in the run.** Last year his voice was out in the world with something quietly draining him. This year is foundations against direct opposition. Next year the ground moves and the rebuilding finally starts — flat weather, his own work, no fight from above. The year after that, the rebuilding is paid for, with the weather on his side. Then the hard weather returns once more before the run turns generous. Every one of those later years is decided by what he refuses to build on now.
+Second, his body. He will treat himself as a machine that needs no maintenance, and this is the year it catches up. One proper day of rest a week, guarded like a meeting. Say it once and mean it.
+
+**Where this sits in the run of years** is in his own letter. The short version: this year he builds, next year the ground moves and the rebuilding starts, and the year after that the rebuilding is paid for. So the quiet is the point.
+
+And do not let him feel that a quiet year is a disappointing one. He is doing exactly what this year asks of him.
 
 ---
 
-### 6.4 Vicki Desh — what her year looks like from where you stand
+### 6.4 Vicki Desh — what his year looks like from where you stand
 
-Vicki is fourteen, and hers is the hardest year in the house for her age — which is exactly why it needs saying carefully and without drama.
+He is thirteen, and this is a quiet year for him — quiet in the way that matters at thirteen, which is that most of the work is happening inside.
 
-The weather gives her nothing and takes nothing; everything is inside the year itself. Hers is the harshest kind — the pulling-down of whatever was built on a false foundation — and the second current is the same in a different form: plans dissolving, things coming to nothing in the hand. At fourteen this does not mean disaster and I will not dress it as one. It means the things she has built her sense of herself on — a friendship group, an idea of who she is, a belief about how the world works — are being taken down and rebuilt, and she will feel it happening without being able to explain it. Her inner life is the strongest thing in her year by a long way. Her closest relationships and her own things are the weakest.
+This is a year to turn inward: to think, to read, to notice, and to work out who he is when nobody is watching. That is healthy for a boy his age, and it should be protected rather than filled up with activity. He may seem less interested in the noise of the world this year and more interested in his own head. Let him have that.
 
-**The two concrete dangers.** First, withdrawal — going quiet, staying in her room, deciding people are too much trouble. The risk in her year is that withdrawal hardens into isolation, and at fourteen that hardening happens fast. Second, the company she keeps. What comes down in a year like this is what was built on something false, and for a teenager the most common false foundation is a person she has decided to trust completely. She is at the age where one friend can become the whole world.
+But I will be honest with you, because you are his mother: this year carries a real clearing for him. Something he relies on — a friendship group, a place he felt secure, an idea he had about himself — may change or fall away, and he may feel it more than he shows. It is not misfortune. It is a boy's picture of himself being rebuilt on truer ground, and it is best done now, at thirteen, while you are still the person he comes home to. What he needs is not answers. It is a steady place to land.
 
-**What the year actually gives her.** Her inner life this year is stronger than anyone else's in this document, including the adults. Whatever else 2027 does, it makes her deeper. She will ask bigger questions, notice hypocrisy sooner, and become harder to fool, including by adults. That is not a problem. It is something true being built where something false was standing.
+The caution is the same one that shadows every inward year: withdrawal that hardens into loneliness. He will want to be alone, and being alone will feel good at first and bad later. The measure of whether this year goes well for him is not his marks — it is whether he still has two or three real friends by December, and whether he still talks to you. Keep the door open. Invite, do not interrogate. Give him small responsibilities — something to take care of, someone to check on — because responsibility is what keeps a withdrawing boy connected to the world.
 
-**What protects her.** Dull, reliable routine. Sleep, food, school, the same people, the same rules. One adult she can talk to who is not her mother. Care around vehicles, roads, travel and unsupervised time, kept tighter this year than she will like. And the door kept open — not surveillance, presence. The protection is not a lecture about her friends; it is being available at the hour she finally wants to talk.
+His safety and his health need guarding this year, in the ordinary practical ways: the road, the gate, who he is with, how late, how he sleeps, whether he eats. In a year shaped like this, the small protective things are the whole work. And this is also the age where comparison does damage — he will measure himself against louder boys and come up short in his own mind. Do not add to it. His strength this year is depth, not noise, and depth takes longer to show.
 
-**What not to say to her.** Nothing about this being a hard year. A fourteen-year-old given a label lives inside it. Say instead that she is changing, that it is allowed to feel like loss, and that you are not going anywhere.
+His open months are May and September. If there is a new school, a team, a hobby or a friendship to encourage, those are the months.
 
-**Where this sits in the run.** Last year was heavy on her too, in a different way. This year is the inward one and the ground moves. Next year is a year of taking charge while the ground frays. Then a finishing year with the weather on her side — that is the one where this settles, and it is not far away.
+**Where this sits in the run of years.** Last year was heavy on him too, in a different way. This year is the inward one and the ground moves. Next year is a year of taking charge while the ground frays. Then a finishing year with the weather on his side — that is the one where this settles, and it is not far away.
 
-**For you, Mama Mwangi Desh.** Her year is the same shape as her sister-in-law Sandra's, who is eleven years older and walking through it right now. That is worth knowing, because Sandra can tell her what it feels like at twenty-five, and a fourteen-year-old will listen to that far sooner than she will listen to you.
+He does not need to be pushed this year. He needs to be kept company while he grows.
 
 ---
 
 ## 7. Mwangi Desh
 
-**What this year is:** the hardest weather in this document, landing on a man strong enough to survive it and stubborn enough to make it worse.
+Brother, happy New Year. I want to tell you what I see for you this year, and I want to be honest with you about it rather than encouraging in the easy way, because this is one of those years that will not be remembered for how it felt while it was happening.
 
-I am going to be straight with you, because for you the soft version of this letter would be a disservice.
+This is a foundation year. Not a year of breakthroughs and applause — a year of quiet, unglamorous, repetitive work that builds the thing you will stand on for the next several years. The temptation will be to feel that nothing is happening, that everyone else is moving and you are standing still. You are not standing still. You are laying a floor. Nobody photographs the floor.
 
-Everything in your year points the same way, and it points against you. The year itself is one that pulls down whatever was built on a weak foundation — not gently, and not negotiable — and it concentrates on your working life: the arrangement, the role, the assumption about how it was going to go. On top of that, the weather is in direct opposition to your nature this year. Not unhelpful — opposed. A year and a man standing on the same ground, claiming the same territory, neither able to absorb the other. Call it what it is — unusually intractable: rivalry without resolution, partnerships strained by different priorities, decisions that were obvious becoming paralysed by competing values. And this is a hard version of that weather, not a mild one.
+It is also, for you specifically, a solitary year. You will find yourself withdrawing to get things done — becoming self-contained, even isolated, and doing the work alone because it is simpler than explaining it to anyone. There is real strength in that, and you should use it. But be clear-eyed about the cost: this is not a year where the world will come to you, and if you let the solitude become a habit, you will end the year having built something solid and having no one to show it to.
 
-I want you to hold that without panic and without pretending. It is not a prediction of disaster. It is a forecast of a year in which everything you build is tested while you are building it, in which the tests come from outside rather than from your own mistakes, and in which the penalty for building on anything false is immediate.
+And this is a year that changes the shape of your life — a duty, a role, a definition, the thing you are responsible for. It will not be dramatic. It will simply be different by December, and the measure of whether the year succeeded is whether the new structure is stronger than the one it replaced.
 
-**What the year is actually doing.** Your working life is where everything concentrates — direction first, then money and assets, then your name. The year is taking apart the structure underneath that working life and it will let you rebuild on better ground. It will not let you rebuild on the same ground. That is the whole assignment.
+So here is what I would ask of you.
 
-**The specific danger, stated plainly.** It is not lack of opportunity. The pattern is clear on this: the danger in a year like yours is overexposure to an opportunity that looked safe too early. Money is your second strongest area and also your biggest exposure — a commitment that locks your liquidity, a partnership that pools your capital with someone whose priorities are not yours, a venture whose real risk only becomes visible after you have signed. Two more things: your body, because burnout is the specific risk of your year and your health discipline is among the lowest in this document; and your solitude, because a man like you does not ask for help and then resents not being helped.
+**Build one structure that lasts.** Not five plans, not a dozen ideas — one financial structure you will not touch for years. A savings discipline, an investment account, a property commitment, whatever fits your life. Then leave it alone and let time do the work.
 
-**The timing.** April and September. The rest of the year will feel like pushing a door that opens on its own in those two months.
+**Take care of your body like it is part of the job.** This is the weak point of the year for you, and I say that plainly. The pattern is to treat yourself as a machine that needs no maintenance, and it catches up around this stage of a man's life. One full day of recovery a week, guarded as seriously as any meeting. Sleep. Movement. It is not indulgence.
 
-**What actually decides this year for you.** Three things, all unglamorous.
+**Do not let work eat your relationships.** They will feel neglected this year because you will be busy, and it will not happen naturally — you will have to schedule it, deliberately, and keep it the way you keep a commitment to a client. The people around you will not ask twice.
 
-First: define your downside before you expand. Not after — before. Written, with a figure on it, and a limit you do not cross in a bad month. The difference between the men this year destroys and the men it promotes is almost always whether they drew that line in advance.
+**Expect friction with other people's pace.** You are steady, you are determined, and this year the world will feel erratic to you — people working in bursts, changing plans, taking things lightly. You will want to correct them. Do not spend your authority on that. Keep your own rhythm and let theirs be theirs.
 
-Second: do the physical things. Sleep, food, the check-up, the car, the road at night, the insurance. Your year's protection is not spiritual, it is logistical. Every one of those details is how this year stays a metaphor instead of becoming literal.
+Financially, this is a year of discipline rather than gain: pay down what you owe, budget tightly, avoid anything that requires you to stretch. There is money in the year, but it comes through structure and patience, not through a leap. Work is the strongest field of your year — how you do it, who you do it for, what it is building. Get that right and the money follows.
 
-Third: do not go through it alone. Your year is solitary by nature and it rewards you for it, which is exactly the trap. One person who knows what is actually happening — not to advise you, just to know — is the difference between solitude and exile.
+This is the year that quietly separates a man from a former version of himself. The decision you make about what you are building will matter more than how the year feels while you are making it.
 
-**The longer stretch you are inside.** Until you are thirty-five you are in a stretch that is a summons rather than a success. It is not materially generous. It is where the call to something larger becomes undeniable and comfortable routines get interrupted. That is why your year is about meaning and structure at the same time, and why what you are being called to is not a bigger version of what you are doing but the true version of it.
+Your doors are widest in April and September. Make the decisions that need courage in those months — the commitment, the application, the conversation you have been postponing.
 
-**What comes after.** Next year the ground moves and the rebuilding finds its shape. The year after consolidates it, and what you rebuild becomes the foundation of your thirties. Then hard weather returns in a few years. The point of this year is not to survive it. It is to be standing on something true when it comes back.
+**Where this sits in the run of years.** Last year your voice was out in the world with something quietly draining you. This year is foundations against direct opposition. Next year the ground moves and the rebuilding finally starts — flat weather, your own work, no fight from above. The year after that, the rebuilding is paid for, with the weather on your side. Then the hard weather returns once more before the run turns generous. Every one of those later years is decided by what you refuse to build on now.
 
-**One last thing.** This year will make you harder — more exacting, less tolerant of vague motives, quicker to see through people. That is the year giving you something. The man who comes out of 2027 with a clearer eye and a smaller circle of real people has used the year correctly. The one who comes out bitter has let it use him.
-
----
-
-## 8. Antony Kangata
-
-**The shape of this one:** a movement year with a debt attached, under a sky that offers nothing.
-
-Both currents of his year point at change, travel, variety, communication — which means the year amplifies whatever he does, and that is a warning as much as a gift. The deeper current carries a condition: freedom has to be exercised with discipline, and what this year gives is real but reversible, subject to currents that can undo a fortune as quickly as they made it.
-
-**What the year gives.** How visible he becomes is the strongest thing in it, then what he says and makes. His overall strength is modest — this is not one of his big years — but the visibility is real: at nearly fifty he will be seen and heard more than the year's weight suggests, and his words will travel further than his position justifies.
-
-**The danger, specifically.** Two forms. First, movement used as escape rather than expansion — leaving, changing, travelling, restlessness dressed as opportunity, with the gains evaporating in the next current. The test is simple: is he moving towards something or away from something? Second, the longer stretch he is inside until fifty-three, which is a testing of trust: people who present as friends proving unreliable, partnerships dissolving, and particular complication from the opposite sex. Under that, this year's movement should not be financed by partners or made on somebody else's promise.
-
-**The weather.** Lukewarm for him — no help, no hindrance, no warmth. And its specific cost is worth passing on as it stands: beware the younger or weaker person who wants to be cared for. At his age and with his generosity, that is the shape this year's cost will take.
-
-**The longer stretch ahead.** What comes after this one is the stretch of release, where what a man has not let go of is taken out of his hands. Nothing to fear in that, but worth knowing: the structures he keeps in this stretch are the ones he will be sitting with in the next, and a movement year is the worst moment to pull down a structure that still works.
-
-**The timing.** April and September. The rest of the year rewards patience more than motion.
-
-**Where this sits in the run.** Last year was foundations. This year is movement. Next year is home and duty with the ground fraying under it, so the move he makes now will be tested there. Then an inward year that helps him, then money and authority, and then a closing year that comes at him hard. A movement year is best spent preparing the ground for the two after it.
-
-**For you, Stanley.** He is an elder, so this letter should reach him as news rather than instruction. Give him the two things: move towards something rather than away from it, and do not let a partner finance the move. Everything else in here he already knows about himself.
+And one last thing: perfectionism is not discipline. This year you will be tempted to keep refining instead of finishing. Finish things. A finished, imperfect structure will carry you; a perfect one that is still on paper will not.
 
 ---
 
-## A word on sharing these
+## 8. John Mwangi Waithera
 
-**Give the year, not the verdict.** Nobody accepts a warning about themselves. People accept a description of the weather and then draw their own conclusion. Lead with what the year is, and let them ask what to do about it. If they never ask, say less than you planned.
+Happy New Year. You are at the age where everyone tells you what to do, so I will try instead to tell you something useful about the year in front of you.
 
-**Say it out loud, in your own voice.** These are written to be spoken. Read a line before you send it. Where it says "likely", say likely; where it says "the likeliest shape", say that. It is the difference between foresight and fortune-telling, and people trust the first one far more.
+This is your year to be seen. Your voice — writing, speaking, performing, presenting, anything where your mind meets an audience — will travel further this year than it has any right to. Opportunities will come to you because of how you express yourself, not because of who you know, and the reward will arrive faster than the effort seems to justify. That is genuine and it is rare, and it will not last in this form; years like this are meant to be used.
 
-**If anyone asks how you know** — and they will — give the true and simple answer: you watch them, you have watched years turn before, and this is what you see coming for them. Do not dress it up as anything more than what it is. The moment it sounds like a method, people argue with the method instead of looking at their year.
+So use it with one rule: **one vehicle**. One project, one channel, one message, one audience that matters. The year rewards the person who commits to a single stage and punishes the one who chases every applause. Spread yourself across five things to please five different groups and you will end the year with none of them.
 
-**To an elder sister.** Joyce and Zipporah both. Do not instruct them; they have earned the right to be the authority on their own life. Bring the year as news, then ask rather than tell. With Joyce, lead with the strength of her year and let the warning about partners arrive as a question — who is holding the money in this? With Zipporah, give the specific leak, not the general lesson; she will not accept a sermon and she will act on a detail.
+There is a second layer to this year and I want you to know about it, because it is the part nobody talks about.
 
-**To an elder brother, or any man older than you.** Antony, and anyone like him. Keep it to two sentences of substance and then let him talk. Never correct him in front of other people, and never let it sound as though you think he cannot see it himself. What he needs from you is the one thing he has not said out loud, not a briefing.
+You will achieve something visible this year and still feel strangely empty underneath it — a sense that while one road went well, another was not taken, and you cannot quite stop thinking about it. That feeling is not ingratitude and it is not a warning that something is wrong with you. It is what happens when a mind as active as yours does not yet have a settled direction. The answer is not to keep every option open in case you choose wrong. The answer is to choose a direction — any honest one — and give your intelligence a place to live. A sharp mind without a road turns on itself.
 
-**To an elder woman of the house.** Mama Mwangi Desh. Frame her year as vindication, because it is — hers is the year her authority gets confirmed. Carry the caution about looking after everybody as your own worry rather than as her fault, and she will hear it.
+The other warning is about people. Your work and your name will attract people who want a piece of them. This year, effort you put in may be absorbed into other people's plans, credited to other people's names, and repaid with promises. Be generous, but be awake. Put your name on your work. Do not hand over the whole of your thinking to someone who is only borrowing it.
 
-**Your own household.** Sandra's letter must never arrive as a warning about her. Read her the part about the weather being on her side first; she will need something true to hold when the pulling-down starts. Amanda gets the routine, not the letter. Oracle's is addressed to the two of you and should never be read in front of him or called his destiny.
+On money: what comes in through your talent this year will be real, and you will spend it as fast as it arrives if you are not deliberate. Track it. It is not about being tight — it is about not ending a good year with nothing to show.
 
-**Mwangi Desh.** Hand this one in person, not on a phone. Do not open with "this is the hardest year" — open with the fact that the weather is fighting him, because that is the part that makes him a man in weather rather than a man failing. Then the three decisions, then leave it. He will come back to it himself.
+And build one daily discipline, one only, and treat it as unbreakable regardless of your mood. That single structure is what will turn this year's talent into next year's foundation. Everything else can be negotiated; that cannot.
 
-**The ones just behind you.** Thumbi, Salome, Gedion: they will hear a peer, so be a peer. Thumbi needs to hear that the name comes before the money. Salome needs the contradiction said plainly — the sky is helping, the ground is being poured, the harvest is next year. Gedion needs his body and his disappearing named, with the collapse framed as something being built underneath it.
+Romantically and socially, this is a warm year — new people will arrive through the work you do, and the connections made now will feel effortless. Enjoy them. Just do not confuse being admired with being known.
 
-**The young ones.** John Waithera, John Kiragu, Derick, Maina, Desh Kiragu, Vicki, Peris. Drop the language of years and speak in theirs: the audience, the friend group, the thing finished, the road chosen. Vicki's should be the softest in delivery and the firmest in the practical detail — she will remember the tone long after she forgets the words, and she is the one who most needs the door left open. Peris gets encouragement and one earned responsibility. And Derick should be told, without hedging, that this is his year — a young man told the truth about a good year learns to trust the letters about the bad ones.
+Your strongest windows are early in the year, around September, and again toward December. Put the auditions, the submissions, the launches, and the difficult conversations there.
+
+**Where this sits in the run of years.** Last year the weather was with you. This year you are seen while your crowd frays. Next year is the heaviest of your young life — enormous pressure, exposure, everything at once — and it comes on flat ground, so it gets carried or dropped on your own strength. The year after is change under a drain. What you learn to finish this year is what gets you through next year standing up.
+
+You are young and standing at the fork. Choose a road this year. You can always change it later — but you cannot build anything while standing at the junction.
+
+---
+
+## 9. Antony Kangata
+
+Happy New Year, my friend. I am going to give you the honest word rather than the comfortable one, because this is a fast year for you and fast years punish people who are not warned.
+
+This is a year of movement. Opportunities will arrive and depart at a speed you are not used to — sudden openings, sudden endings, chance encounters that change the direction of things, travel, relocation, a change of role or sector. Plans you make in January will not survive to December in their original form, and that is not failure; that is the year doing what it does. The only real mistake in a year like this is rigidity — holding on to a plan because you announced it, while the door it belonged to closes.
+
+Your gift this year is magnetism through communication. Your words will draw people. What you write, say, publish, teach, or put your name to will attract attention faster than usual and open doors you have not knocked on. Use it deliberately — choose one message and one channel — because the pull is strong enough that scattering it would be a waste of a rare thing.
+
+There is also a lesson built into your year, and it is worth naming plainly: this is a year that asks you to exercise freedom with discipline. In the past, freedom without commitment may have been your pattern. This year the same energy is available, but it only pays out to a man who chooses, commits, finishes. Say yes to fewer things and mean them longer.
+
+Now the caution, and it is the heart of the matter.
+
+In a year like this, the danger does not come from you. It comes through other people. Your dealings with money will be fortunate, but they carry risk because of what others do with what passes through their hands. Partnerships, joint ventures, deals where someone else holds the controls — these are the places where a good year can be turned into a bad one. So before you commit: define what you can afford to lose, keep a reserve that nobody knows about, get it in writing, and keep a clean exit. Do not let speed of conversation substitute for clarity of terms.
+
+There is a second risk I want to name, because it is specific to you. This year will bring someone weaker or younger who wants to attach themselves to your strength — someone who needs taking care of, who admires you, who will make it feel unkind to say no. Be careful. You are not obliged to carry everyone who is drawn to your steadiness, and this year the cost of doing so will be higher than usual. Kindness with boundaries. Say no early rather than resentfully later.
+
+And take care on the road and in the elements this year. Movement is generous to you, but in a fast year the ordinary risks — travel, weather, water, vehicles, speed, fatigue — deserve more respect than usual. It is a small instruction and it matters.
+
+Do not dismantle what works. In a change year, the temptation is to abandon a structure that is merely uncomfortable rather than finished — a job, a commitment, an arrangement. Before you tear anything down, use this test: if in a year's time the reasons still stand, they were real. If they have evaporated, it was restlessness, and restlessness passes.
+
+At home, renegotiate rather than run. Relationships this year will be strained less by conflict than by your need for freedom. Talk about the terms instead of quietly stepping outside them, and the year will hold.
+
+Your health will follow the variety you give it — movement, travel, change of scene — but keep one steady habit underneath it all, because a fast year without an anchor is how people burn out.
+
+Your doors are widest in April and September. Put the big decisions there: the deal, the move, the conversation, the yes.
+
+**Where this sits in the run of years.** Last year was foundations. This year is movement. Next year is home and duty with the ground fraying under it, so the move you make now will be tested there. Then an inward year that helps you, then money and authority, and then a closing year that comes at you hard. A movement year is best spent preparing the ground for the two after it.
+
+A year of change is not a year to be survived. It is a year to be steered.
+
+---
+
+## A word on handing these over
+
+A few things I want to put down before these go out, mostly reminders to myself.
+
+**Give the year, not the verdict.** Nobody accepts a warning about themselves; people accept a description of the weather and then draw their own conclusion. Lead with what the year is and let them ask what to do about it. If they never ask, say less than I planned.
+
+**Say it in my own voice, out loud, before I send it.** These are written to be spoken. Where it says "likely", I should say likely. It is the difference between foresight and fortune-telling, and people trust the first one far more.
+
+**When they ask how I know** — and they will — the honest answer is enough: I watch them, I have watched years turn before, and this is what I see coming for them. Nothing more than that, and nothing dressed up.
+
+**To my elder sisters.** Joyce and Zipporah. I do not instruct them; they have earned the right to be the authority in their own lives. Bring the year as news and ask rather than tell. With Joyce, lead with the strength of her year and let the warning about partners come as a question — who is holding the money in this? With Zipporah, give the specific leak rather than the general lesson; she will not accept a sermon and she will act on a detail.
+
+**To an elder brother, or any man older than me.** Antony, and anyone like him. Two sentences of substance, then let him talk. Never correct him in front of other people and never let it sound as though I think he cannot see it himself. What he needs is the one thing he has not said out loud, not a briefing.
+
+**To an elder woman of the house.** Mama Mwangi Desh. Her year is a vindication, and I should frame it that way, because it is. The caution about looking after everybody lands better as my own worry than as her fault.
+
+**At home.** Sandra's letter must never arrive as a warning about her — read her the bright half first, because she will need something true to hold when the clearing starts. Amanda gets the routine, not the letter. Oracle's is addressed to us and should never be read in front of him or called his destiny.
+
+**Mwangi's.** In person, not on a phone. Do not open with the hardest year; open with the fact that the weather is fighting him, because that is the part that makes him a man in weather rather than a man failing. Then the three decisions, then leave it. He will come back to it himself.
+
+**The ones just behind me** — Thumbi, Salome, Gedion: they will hear a peer, so be a peer. Thumbi needs to hear that the name comes before the money. Salome needs the contradiction said plainly. Gedion needs the body and the disappearing named, with the collapse framed as something being built underneath it.
+
+**The young ones** — John, John Kiragu, Derick, Maina, Desh, Vicki, Peris: drop the language of years and speak in theirs, the audience, the friend group, the thing finished, the road chosen. Vicki's should be the softest in delivery and the firmest in the practical detail, because he will remember the tone long after he forgets the words. Derick should be told, without hedging, that this is his year — a young man told the truth about a good year learns to trust the letters about the bad ones.
